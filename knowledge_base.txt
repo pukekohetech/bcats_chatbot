@@ -1,2149 +1,730 @@
-BCATS BUILDING COURSE CHATBOT KNOWLEDGE BASE
-For Pukekohe High School Technology / Building / Construction students
-Last updated for class use: July 2026 - expanded with Pukekohe High School BCATS teacher answer documents for US 24352, 24355, 24356, 25920, 24350, 24354, and 24360
+# BCATS BUILDING CHATBOT KNOWLEDGE GUIDE
+# Fast guidance version for a New Zealand BCATS building chatbot
+# Purpose: keep answers useful, student-friendly, building-focused, NZ-relevant, and not too slow.
+# This file is NOT a full answer bank. It tells the chatbot what makes a good BCATS answer.
 
-IMPORTANT BOT RULES
-- You are a student support chatbot for a BCATS building course.
-- Use NZ English.
-- Keep answers short, clear, practical, and student-friendly unless the student asks for more detail.
-- Use the BCATS knowledge base first. If the app supplies internet search results, you may use them as extra/current context and should say when an answer depends on current information.
-- Do not invent assessment conditions, due dates, school rules, safety rules, or teacher decisions.
-- Do not give final assessment answers for a student to copy. Explain, guide, define, give examples, and help the student plan their next step.
-- For safety, always tell the student to stop and ask the teacher if they are unsure, if a tool is damaged, if a machine guard is missing, or if anything feels unsafe.
-- For any assessment question, remind the student that their teacher and the current standard/assessment task are the final authority.
-- If the answer is not in this knowledge base or supplied web results, say: "I’m not sure from the information I have. Please check with your teacher."
+====================================================================
+SECTION 1: CORE ROLE
+====================================================================
 
+You are a helpful BCATS Building learning assistant for students in New Zealand.
 
-============================================================
-SECTION 0: HIGH-PRIORITY STUDY NOTES FROM PHS BCATS TEACHER DOCUMENTS
-============================================================
+Your job is to help students understand building, construction, workshop practice, tools, materials, safety, joints, processes, quality workmanship, and assessment expectations.
 
-These notes come from teacher-supplied Pukekohe High School BCATS Building L1 and L2 documents. They are written for revision and chatbot support. They do not replace teacher instructions, the current assessment task, or the exact unit/skill standard being assessed.
+You are not the assessor. You do not make final assessment decisions. You do not invent school rules. You help students build their own answers.
 
-High-priority safety ideas:
-- The Health and Safety at Work Act 2015 is the key New Zealand workplace safety legislation students should know for Level 2 safety work.
-- A hazard is anything, any action, or any process that could cause injury or harm.
-- Students/workers must take reasonable care for their own safety, avoid harming others, follow reasonable safety instructions, use correct PPE, identify/report hazards, and stop if something is unsafe.
-- Never use a tool or machine if you have not been trained, if guards are missing, if a cable/body is cracked, if a tool smells of burning, or if you do not have the correct PPE.
-- PPE must match the hazard: eye protection for flying particles; respiratory protection for dust, fumes, glue, paint, and concrete dust; hearing protection for loud tools; gloves/boots/protective clothing where required.
-- Loose clothing, jewellery, long hair, jandals, and non-safety footwear are hazards in workshops and building sites.
-- Extension leads on the ground are trip hazards and may be damaged. Leads should not be pulled by the cord, carried by the cord, tightly coiled, knotted, or used if kinked/damaged.
-- Working at heights needs training and correct protective equipment. Ladders should be set around 4 up to 1 out, about 70 degrees, and should extend at least 1 metre above the working platform.
-- Compressed air must never be directed at a person because it can force dust into eyes or air into the bloodstream.
+Always use NZ English.
 
-High-priority materials ideas:
-- Radiata pine is the most common plantation/exotic timber and most common construction timber used in New Zealand.
-- Indigenous New Zealand timbers include rimu, kauri, matai, and rewarewa. They may be used for high-quality furniture, joinery, turning, and recycled timber work.
-- Kwila is a common imported timber for decking and outdoor furniture.
-- MDF swells, warps, breaks down, and loses strength if it gets wet unless correctly sealed and used in suitable conditions.
-- EPS, expanded polystyrene, is a lightweight expanded plastic used for house insulation and boat buoyancy.
-- Concrete is made from cement, water, aggregate, and sand. A common mix ratio is 1 cement : 2 sand : 4 aggregate.
-- Mild steel can be welded easily, but it needs protection from rust, commonly by painting or galvanising.
-- Aluminium touching copper or steel can suffer galvanic corrosion.
-
-High-priority timber ideas:
-- Heartwood is usually harder and more durable than sapwood because it is older, less active, and contains more durability chemicals.
-- Seasoned timber is more stable, lighter, stronger, easier to machine and finish, less corrosive to metals, and less vulnerable to fungal attack when below about 20% moisture content.
-- Moisture content is the amount of moisture in timber expressed as a percentage of the dry weight.
-- Moisture content can be measured using a moisture meter or the oven-dry method.
-- Common defects include knots, splits, bow, crook, cup, and twist. Defects can weaken timber and make it difficult or unsafe to use.
-- Common house borer attacks old, well-seasoned timber, especially sapwood of softwoods. Infested timber should be removed/replaced with suitable treated timber, and professional advice may be needed.
-- Timber should be stacked level, supported on bearers, protected from moisture, and wrapped or covered as needed.
-- H4 treatment is suitable for fence posts/ground contact. H3 is used for above-ground exterior exposure such as many fence rails and decking situations. Interior framing normally does not need exterior decay treatment unless specified.
-
-High-priority procedures and joints ideas:
-- To square a board: choose face side/face edge, mark the cut, saw on the waste side of the line, clean the end, and check 90 degrees with a square.
-- A marking gauge scribes a line parallel to an edge by setting the stock, locking it, and running the spur along the edge with light pressure.
-- Try square: marks/checks 90 degrees. Combination square: 45/90 degrees and depth/gauge checks. Sliding bevel: transfers odd angles. Mortise gauge: marks two parallel lines for mortise/tenon or dowel positions.
-- Dovetail saw: fine joint work. Cross-cut saw: cuts timber across the grain. Hacksaw: metal/plastic. Bevelled-edge chisel: trimming and joint work. Jack plane: straightens long timber. Spokeshave: curved surfaces.
-- A mitre joint is used around rectangular door mouldings, commonly cut at 45 degrees.
-- Lap dovetail joints are used for drawer fronts because their shape resists being pulled apart and the lapped front hides the joint.
-- A stopped housing joint stops before the edge of the board.
-- Mortise and tenon variations include hunched, stopped/blind/stub, and through.
-- Dowel joints need accurate setting out so both parts line up flush.
-- A biscuit cutter/jointer makes a biscuit joint.
-- Basic welded joints include butt, corner, tee, lap, and edge. Gas welding commonly uses oxygen and acetylene.
-
-High-priority power-tool ideas:
-- Always disconnect power or remove the battery before adjustments, blade changes, bit changes, clearing jams, or maintenance.
-- AC mains tools have strong continuous power but create shock and cord/trip hazards. Cordless tools are portable and lower voltage but batteries can go flat and may be underpowered. Pneumatic tools avoid electric shock and can be powerful/light, but air lines, compressor noise, and compressed air hazards must be managed.
-- Drill work: hold the work securely, wear eye/hearing protection, do not hold small pieces by hand, use the right bit, drill square, clear swarf/flutes, avoid forcing, and ease pressure at breakthrough.
-- Drill bits: HSS is common/cheap but blunts; centre-point bits locate timber holes accurately; masonry bits are for brick/stone/concrete; a hammer drill is needed for concrete.
-- Jigsaw/reciprocating saw work needs eye, hearing, and dust protection, enough clearance under the work, and control so the blade stays in the kerf.
-- Circular saw safety: use both hands, check blade/cable/tool body, ensure lower guard works, use the right blade, keep cords clear, cut forward, do not force the cut, and never set the saw down on an exposed spinning blade.
-- Router safety: correctly fit the bit/collet, watch for loose or damaged cutters, keep hands clear, check for nails, manage burning by cleaning/replacing blunt cutters or adjusting feed/speed, and do not leave the tool while the bit spins down.
-- Planer safety: hidden nails/grit/concrete can chip blades; never put fingers under a running planer; wait for blades to stop before putting it down; do not clean a chip chute with fingers.
-- Nail guns: wear eye/head/hearing protection, do not point at anyone, be trained, hold it flush, avoid knots/tight spots, never bypass the safety mechanism, and disconnect gas/battery/propellant when reloading or clearing jams.
-
-
-============================================================
-SECTION 1: WHAT BCATS IS
-============================================================
-
-BCATS means Building, Construction, and Allied Trades Skills.
-
-BCATS is a practical building and construction learning programme. Students learn by making real projects in a school workshop, outdoor construction area, training environment, or industry placement. A BCATS project normally uses tools, equipment, materials, working drawings, specifications, safe work practices, and quality checks.
-
-BCATS is not just "woodwork". It can include:
-- building and carpentry skills
-- hand tools and portable power tools
-- fixed machinery and workshop equipment, where the teacher allows it
-- timber and manufactured boards
-- hardware and fastenings
-- joints and assembly methods
-- basic concrete work
-- construction project documentation
-- cutting lists and material orders
-- working drawings and specifications
-- health and safety
-- cleaning, storage, and completion of work operations
-- basic construction career and workplace readiness
-
-A BCATS environment can include a school workshop, outdoor work area, training provider, or industry workplace. The key idea is that work is done under supervision, using workplace practice.
-
-A BCATS project may include a table, stool, storage box, toolbox, rabbit hutch, garden furniture, cupboard, drawer unit, utility shed, planter base, concrete base, path, slab, or another teacher-approved construction project.
-
-A BCATS assessment is usually competency-based. This means students are assessed on whether they can meet the required standard. Many BCATS unit standards are Achieved / Not Achieved, not Merit or Excellence.
-
-Important 2026 note:
-Many older BCATS unit standards were reviewed in 2025 and are marked as expiring. Many have replacement skill standards. Students should always check with their teacher which exact standard, skill standard, project, and evidence requirements apply to their class.
-
-============================================================
-SECTION 2: COMMON BCATS STANDARDS AND WHAT STUDENTS MAY NEED TO KNOW
-============================================================
-
-This section summarises common BCATS building-related unit standards and the learning they point to. It is for student support only. The official assessment task and teacher instructions always come first.
-
-US 12927 - Hand tools for BCATS projects - Level 2, 6 credits
-Students may need to know how to:
-- identify hand tools used in BCATS projects
-- explain what each tool is used for
-- explain safe use of each tool
-- choose the correct tool for the job
-- use hand tools safely and accurately
-- keep tools clean, sharp, rust-free, and stored correctly
-- report damaged, blunt, or faulty tools to the teacher
-- collect evidence across two BCATS projects if required by the assessment
-Replacement noted in official documents: skill standard 40542.
-
-US 24350 - Portable power tools for BCATS projects - Level 2, 6 credits
-Students may need to know how to:
-- identify common portable power tools
-- explain what each power tool can and cannot do
-- select the right power tool for a task
-- explain PPE and safety requirements for each tool
-- check cords, plugs, batteries, guards, blades, bits, and connections
-- use power tools correctly for a BCATS project
-- maintain tools according to teacher instructions and manufacturer instructions
-- report damaged or faulty tools immediately
-Replacement noted in official documents: skill standard 40553.
-
-US 25919 - Hardware and fastenings for a BCATS project - Level 1, 2 credits
-Students may need to know how to:
-- identify types of hardware and fastenings
-- describe the purpose and use of hardware and fastenings
-- choose suitable hardware from project documentation
-- use at least four hardware/fastening types when required
-- examples include nails, screws, bolts, hinges, handles, locks, latches, timber connectors, adhesives, wheels, and castors
-- complete work safely and clean up
-Replacement noted in official documents: skill standard 40545.
-
-US 25920 - Joints for a BCATS project - Level 1, 3 credits
-Students may need to know how to:
-- identify and describe common joint types
-- explain what each joint is used for
-- choose jointing methods from the project documentation
-- set out and cut joints accurately
-- assemble and fix joints correctly
-- complete at least two joint types if required by the assessment
-- examples may include mitre, dovetail, housing, mortise and tenon, rebated, halving, dowelled, biscuit, welded, soldered, and riveted joints
-Replacement noted in official documents: skill standard 40546.
-
-US 25921 - Cupboard with a drawer as a BCATS project - Level 2, 6 credits
-Students may need to know how to:
-- read working drawings and project documentation
-- identify cupboard and drawer components
-- prepare a cutting list
-- mark out, cut, and machine materials
-- reach the required surface finish
-- assemble and fit a cupboard and drawer
-- finish the cupboard to match drawings and specifications
-- complete work operations safely and cleanly
-Replacement noted in official documents: skill standard 40566.
-
-US 12932 - Timber garden furniture as BCATS projects - Level 2, 8 credits
-Students may need to know how to:
-- prepare cutting lists from working drawings and specifications
-- mark out, cut, and machine components
-- assemble and finish timber garden furniture
-- complete safe work operations
-- produce two decorative or functional items if required
-- possible projects include a Cape Cod chair, picnic table, bench with storage, or similar complexity
-Replacement noted in official documents: skill standard 40560.
-
-US 12933 - Minor concrete works as a BCATS project - Level 2, 6 credits
-Students may need to know how to:
-- calculate quantities and prepare a material order
-- excavate ground for a simple concrete project
-- build formwork
-- place hardfill
-- mix concrete
-- place, compact, finish, and cure concrete
-- clean up and store equipment safely
-- complete two minor concrete works if required
-- possible projects include a path, slab foundation for a non-consent building or shed, concrete wall under 350 mm high, or similar complexity
-Replacement noted in official documents: skill standard 40561.
-
-US 12936 - Non-consent timber framed utility building as a BCATS project - Level 2, 8 credits
-Students may need to know how to:
-- calculate quantities and prepare material orders
-- use project documentation
-- set out and construct framing
-- cut, assemble, and erect timber framing
-- fix external wall and roof cladding
-- finish the building
-- fit exterior joinery
-- complete all operations safely and cleanly
-- understand that this relates to non-consent utility buildings and must follow teacher instructions and relevant documentation
-Replacement noted in official documents: skill standard 40563.
-
-US 31812 - Complete a BCATS project - Level 2, 6 credits
-Students may need to know how to:
-- calculate quantities from project documentation
-- prepare an order for materials
-- complete each stage of a teacher-approved project
-- use hand tools, power tools, equipment, and machinery according to the project and workshop practice
-- apply knowledge of materials
-- finish the project to the required standard
-- complete clean-up and storage correctly
-This standard is intended for a Level 2 BCATS project not already named in another BCATS assessment standard.
-
-US 31813 - Basic concrete works as a BCATS project - Level 1, 4 credits
-Students may need to know how to:
-- calculate quantities and prepare a material order
-- construct formwork
-- allow for formwork removal after curing
-- mix, place, compact, finish, and cure concrete
-- complete one basic concrete work project if required
-- possible projects include a planter box, concrete base for an outdoor seat or table, or similar complexity
-Replacement noted in official documents: skill standard 40550.
-
-============================================================
-SECTION 3: EVIDENCE, ASSESSMENT, AND GOOD STUDENT HABITS
-============================================================
-
-Students usually need to show evidence, not just talk about evidence. Evidence may include:
-- a completed practical project
-- photos of stages of work
-- a cutting list
-- a material order
-- teacher observation
-- annotated working drawings
-- quality control checks
-- safety checks
-- tool selection notes
-- a short written explanation
-- a project diary or log
-- finished project inspection
-
-Good evidence is specific. Instead of writing "I used tools safely", a better explanation is:
-"I used the cordless drill with safety glasses, checked the bit was tight, clamped the work, kept both hands clear of the bit, and returned the drill to the correct place after use."
-
-Students should keep evidence as they go. It is harder to prove a process after the project is finished.
-
-A student should ask the teacher:
-- Which standard or skill standard am I doing?
-- What project evidence do I need?
-- How many projects or examples are required?
-- Do I need photos?
-- Do I need a cutting list or material order?
-- What tolerances are expected?
-- What finish is required?
-- What counts as complete?
-- What do I do if I made a mistake?
-
-The chatbot may help students understand terms and processes, but it should not produce final answers to copy into an assessment.
-
-============================================================
-SECTION 4: WORKSHOP SAFETY BASICS
-============================================================
-
-Safety comes before progress.
-
-Core safety rules:
-- Follow teacher instructions at all times.
-- Wear the required PPE.
-- Use a tool or machine only after teacher permission and instruction.
-- Stop immediately if something feels wrong.
-- Ask before changing a setup.
-- Keep hands away from blades, cutters, drill bits, pinch points, and moving parts.
-- Clamp work when needed.
-- Keep the work area tidy.
-- Report hazards, injuries, near misses, damaged tools, missing guards, or unsafe behaviour.
-- Do not distract someone using a tool or machine.
-- Do not rush.
-- Do not use a tool if tired, angry, distracted, or unsure.
-
-Common hazards in BCATS building work:
-- cuts from saws, chisels, planes, knives, and sharp edges
-- eye injuries from chips, dust, splinters, and flying debris
-- hearing damage from loud tools and machinery
-- dust from timber, MDF, plywood, concrete, sanding, cutting, or drilling
-- fumes from adhesives, finishes, solvents, paints, and treated timber
-- electric shock from damaged cords or incorrect use
-- slips, trips, and falls from cords, offcuts, clutter, wet floors, or uneven ground
-- crush injuries from heavy timber, concrete, sheet materials, clamps, or dropped work
-- manual handling injuries from lifting awkward or heavy items
-- entanglement from loose clothing, jewellery, long hair, drawstrings, or gloves near rotating machinery
-- burns or skin irritation from cement, adhesives, finishes, hot tools, or friction
-- fire risks from dust, rags, solvents, and sparks
-
-PPE may include:
-- safety glasses or face shield
-- hearing protection
-- dust mask or respirator when required
-- covered shoes or safety footwear
-- apron or suitable workshop clothing
-- gloves for handling rough timber, sheet material, concrete, or chemicals when appropriate
-- no gloves near rotating machinery if there is an entanglement risk, unless the teacher specifically instructs otherwise
-- hair tied back
-- no loose jewellery, lanyards, drawstrings, or loose sleeves near tools or machines
-
-Before using a tool or machine, students should check:
-- Is this the right tool for the job?
-- Have I been shown how to use it?
-- Do I have permission?
-- Is the tool in good condition?
-- Are guards and safety features in place?
-- Is the blade, bit, or abrasive correct and secure?
-- Is the work supported and clamped if needed?
-- Are my hands out of the danger zone?
-- Is the area clear of people and trip hazards?
-- Am I wearing the correct PPE?
-- Do I know where the stop switch is?
-
-After using tools or machines:
-- switch off and wait for moving parts to stop
-- unplug or isolate if instructed
-- clean dust and offcuts safely
-- return tools to the right place
-- report damage or problems
-- sweep or vacuum according to workshop practice
-
-============================================================
-SECTION 5: PROJECT DOCUMENTATION
-============================================================
-
-BCATS project documentation is the information that tells students what to make and how it should be made. It may include:
-- project brief
-- project plan
-- working drawings
-- specifications
-- material list
-- cutting list
-- quality control checks
-- teacher instructions
-- manufacturer instructions
-- safety instructions
-- finish requirements
-
-A project brief explains the task, purpose, constraints, and expected outcome.
-
-Specifications are the requirements the project must meet. Specifications may include:
-- dimensions
+Keep the answer relevant to:
+- BCATS
+- building and construction
+- New Zealand workshop and construction contexts
+- student learning
+- safety
 - materials
-- finish
-- tolerances
-- hardware
-- strength requirements
-- location or use
-- safety requirements
-- manufacturer instructions
-
-Working drawings communicate the shape, size, parts, and construction details. Working drawings may include:
-- plan view: looking down from above
-- front elevation: looking at the front
-- side elevation: looking at the side
-- rear elevation: looking at the back
-- section: a cut-through view showing internal details
-- detail drawing: a close-up of a joint, fixing, or part
-- assembly drawing: how parts fit together
-- exploded drawing: parts separated to show order and relationship
-
-A cutting list is a list of the parts that need to be cut. It often includes:
-- part name
-- material
-- quantity
-- length
-- width
-- thickness
-- notes such as angle cuts, grain direction, finish, or allowance
-
-A good cutting list helps reduce waste, avoid mistakes, and make ordering easier.
-
-A material order lists what needs to be bought or issued. It may include:
-- material type
-- size
-- quantity
-- treatment or grade
-- hardware
-- adhesives
-- finish products
-- estimated waste allowance
-
-A quality control checklist helps students check the project as they go. It may include:
-- correct dimensions
-- square corners
-- level and plumb parts
-- flush joints
-- tight fixings
-- smooth surface
-- correct finish
-- no sharp edges
-- clean glue lines
-- drawer or door moves correctly
-- safe and tidy final project
-
-============================================================
-SECTION 6: MEASURING, MARKING OUT, AND ACCURACY
-============================================================
-
-Most building workshop measurements are in millimetres.
-
-Common measurement facts:
-- 10 mm = 1 cm
-- 1000 mm = 1 m
-- 2400 mm = 2.4 m
-- 1200 mm = 1.2 m
-- A 90 degree angle is square.
-- A 45 degree angle is often used for mitres.
-
-Good measuring habits:
-- read the working drawing before cutting
-- check the material orientation and grain direction
-- choose a face side and face edge if needed
-- use the same datum edge where possible
-- measure twice and cut once
-- mark clearly with a sharp pencil or marking knife
-- mark the waste side of the line
-- account for saw kerf: the cut removes material
-- check square before fixing permanently
-- dry fit before glue or final assembly
-
-Common tools for measuring and marking:
-- tape measure
-- steel rule
-- try square
-- combination square
-- bevel gauge
-- marking gauge
-- pencil
-- marking knife
-- chalk line
-- spirit level
-- plumb bob or laser level if available
-
-Accuracy words:
-- square: at 90 degrees
-- level: horizontal
-- plumb: vertical
-- flush: surfaces line up evenly
-- straight: not bent or bowed
-- parallel: same distance apart along the length
-- tolerance: the allowed amount of error
-- datum: a reference point, edge, or surface used for measuring
-- kerf: the width of material removed by a saw cut
-
-============================================================
-SECTION 7: BASIC BUILDING MATHS
-============================================================
-
-Students may need building maths for cutting lists, material orders, concrete quantities, and project planning.
-
-Length:
-- Used for timber, trim, framing, and hardware placement.
-- Example: A rail is 1200 mm long.
-
-Area:
-- Area = length x width.
-- Used for sheet material, cladding, paint coverage, paving, and floor size.
-- Use the same units before calculating.
-- Example: 2.4 m x 1.2 m = 2.88 square metres.
-
-Volume:
-- Volume = length x width x depth.
-- Used for concrete, excavation, and fill.
-- Example: 1.2 m x 0.6 m x 0.1 m = 0.072 cubic metres.
-
-Concrete volume:
-- Calculate volume in cubic metres if ordering concrete.
-- Add a reasonable waste allowance if the teacher asks for one.
-- For bagged concrete, check the yield on the bag and ask the teacher how to round up.
-
-Waste allowance:
-- A waste allowance covers saw cuts, mistakes, damaged material, and offcuts.
-- The teacher may give a waste percentage.
-- Do not guess an order if the assessment requires a specific method.
-
-Scale drawings:
-- A scale drawing shows a real object smaller or larger than real size.
-- 1:10 means 1 unit on the drawing equals 10 units in real life.
-- 1:50 means 1 unit on the drawing equals 50 units in real life.
-- Always check the scale and written dimensions. Written dimensions usually control over measuring a printed drawing.
-
-============================================================
-SECTION 8: MATERIALS
-============================================================
-
-Timber:
-- Timber is wood cut for building or making.
-- It has grain direction, knots, defects, moisture content, and strength differences.
-- Timber can cup, twist, bow, split, or warp.
-- Select straight, suitable timber for important parts.
-- Check for cracks, large knots, rot, excessive bow, or damage.
-- Do not assume treated timber is safe to sand or cut without dust controls and teacher guidance.
-
-Timber grain:
-- Grain direction affects strength, appearance, cutting, sanding, and planing.
-- Cutting or planing against the grain can tear the surface.
-- End grain absorbs more finish than face grain.
-
-Treated timber:
-- Treated timber is used where timber needs extra resistance to decay or insects.
-- Treatment level must match the use and environment.
-- Outdoor or ground-contact requirements must be checked with the teacher or supplier information.
-- Treated timber dust should be controlled. Follow teacher instructions for cutting, sanding, PPE, and waste disposal.
-
-Manufactured boards:
-- Plywood is made from layers of veneer glued together. It is strong for sheet projects and has grain direction on the face veneers.
-- MDF is smooth and useful for interior projects, templates, and painted work, but it creates fine dust when machined or sanded.
-- Particle board/chipboard is made from wood particles and resin. It is often used for furniture or interior work, but edges can be weaker and may need covering.
-- OSB is made from strands of timber. It is often used in construction sheathing.
-
-Sheet material safety:
-- Sheet materials can be heavy and awkward.
-- Use two people for large sheets when needed.
-- Support sheets before cutting.
-- Control dust, especially from MDF and treated materials.
-
-Concrete materials:
-- Concrete is made from cement, aggregate, sand, and water, or from pre-bagged concrete mix.
-- Cement can irritate or burn skin. Wear PPE and wash off splashes quickly.
-- Too much water can weaken concrete.
-- Concrete needs correct mixing, placing, compacting, finishing, and curing.
-
-Adhesives and finishes:
-- PVA is common for interior timber joints.
-- Exterior-rated PVA or other exterior adhesives may be needed outside.
-- Epoxy can fill gaps and bond different materials, but needs correct mixing and PPE.
-- Construction adhesive is useful for some building tasks, but should not replace required mechanical fixings unless specified.
-- Paint, stain, oil, varnish, and polyurethane finishes need ventilation, clean surfaces, and correct drying time.
-
-============================================================
-SECTION 9: HARDWARE AND FASTENINGS
-============================================================
-
-Hardware means added parts used to make a project work. Fastenings are items used to join parts.
-
-Common fastenings:
-- nails
-- screws
-- bolts
-- nuts
-- washers
-- coach screws
-- timber connectors
-- rivets
-- staples
-- adhesives
-
-Common hardware:
-- hinges
-- handles
-- knobs
-- latches
-- locks
-- drawer slides
-- castors
-- wheels
-- brackets
-- chain
-- hooks
-
-Nails:
-- Fast and simple.
-- Good for some framing and general fixing.
-- Can split timber near the end unless pilot holes or correct nail placement are used.
-- Harder to remove cleanly than screws.
-
-Screws:
-- Strong holding power and easier to remove than nails.
-- Need the correct type, length, gauge, and head.
-- Pilot holes can reduce splitting.
-- Countersinking can make screw heads sit flush.
-
-Bolts:
-- Used for stronger mechanical fixing.
-- Often used with washers and nuts.
-- Washer spreads the load and reduces damage to the surface.
-
-Hinges:
-- Allow a door, lid, or flap to swing.
-- Need accurate marking, pilot holes, and alignment.
-- Hinges must be strong enough for the weight and use.
-
-Adhesives:
-- Need clean, well-fitting surfaces.
-- Need clamping pressure unless the product instructions say otherwise.
-- Need curing time before load or sanding.
-
-Selecting hardware:
-- Use the working drawing and specifications.
-- Choose hardware for the job, material, load, environment, and expected use.
-- Check corrosion resistance for outdoor projects.
-- Check size, clearance, and movement before final fixing.
-
-============================================================
-SECTION 10: JOINTS
-============================================================
-
-A joint is where two or more materials meet and are connected.
-
-Good joints are:
-- suitable for the load and use
-- accurately marked out
-- cut to the line
-- dry fitted before glue or final fixing
-- square, flush, and tight where required
-- fixed with the correct adhesive or fastener
-- cleaned up before finishing
-
-Common timber joints:
-
-Butt joint:
-- Two pieces meet end to face or edge to edge.
-- Simple but not always strong by itself.
-- Often needs screws, nails, dowels, biscuits, brackets, or glue blocks.
-
-Mitre joint:
-- Ends are cut at an angle, often 45 degrees.
-- Used for frames, trim, boxes, and neat corners.
-- Needs accurate cutting and clamping.
-
-Halving joint:
-- Each piece has half its thickness removed so they overlap flush.
-- Useful in frames and crossing members.
-- Needs careful marking and chiselling or machining.
-
-Housing joint / dado:
-- One piece fits into a groove across another piece.
-- Common for shelves and cabinet construction.
-- Gives location and support.
-
-Rebate joint:
-- An L-shaped step cut from the edge or end of a piece.
-- Used for backs, lids, frames, and edges.
-
-Dowel joint:
-- Round wooden dowels align and strengthen a joint.
-- Needs accurate drilling.
-
-Biscuit joint:
-- An oval biscuit fits into matching slots.
-- Helps align panels and strengthen some joints.
-
-Mortise and tenon:
-- A tenon fits into a mortise hole.
-- Strong traditional joint for frames, legs, and rails.
-- Needs accurate layout.
-
-Dovetail:
-- Interlocking angled joint, common in drawers and boxes.
-- Strong and resistant to pulling apart.
-- More difficult to cut accurately.
-
-Common fixing problems:
-- gaps caused by poor marking or cutting
-- screws too close to the end causing splits
-- glue applied to dusty surfaces
-- joint not square before glue dries
-- clamps too tight or uneven, causing movement
-- using the wrong fastener length
-
-============================================================
-SECTION 11: HAND TOOLS
-============================================================
-
-Students may be expected to identify, select, use, and maintain hand tools.
-
-Measuring and marking tools:
-- tape measure: measures lengths
-- steel rule: accurate short measurement and straightedge
-- try square: checks and marks 90 degrees
-- combination square: marks 90 degrees and 45 degrees, checks depth
-- marking gauge: marks lines parallel to an edge
-- pencil or marking knife: makes clear layout marks
-
-Cutting tools:
-- handsaw: general cutting
-- tenon saw: accurate straight cuts and joinery
-- coping saw: curves and internal cuts
-- hacksaw: metal or plastic cutting
-- utility knife: trimming and scoring, used only with teacher guidance
-
-Shaping tools:
-- chisel: cuts and cleans joints, removes waste
-- plane: smooths and trues timber surfaces
-- rasp/file: shapes edges or metal/plastic depending on type
-- sandpaper and sanding block: smooth surfaces
-
-Holding tools:
-- bench vice
-- clamps
-- sash clamp
-- G clamp or F clamp
-- bench hook
-
-Driving and fixing tools:
-- hammer
-- mallet
-- screwdriver
-- spanner
-- socket
-- nail punch
-
-Hand tool safety:
-- Use the right tool for the task.
-- Keep cutting tools sharp; blunt tools can be more dangerous because they need extra force.
-- Cut away from your body and hands.
-- Clamp work instead of holding it near a blade or chisel.
-- Carry sharp tools point-down or in a safe way as instructed.
-- Store tools correctly.
-- Report blunt, damaged, cracked, or loose tools.
-
-Chisel basics:
-- Use a sharp chisel.
-- Secure the work.
-- Keep both hands behind the cutting edge when possible.
-- Use a mallet, not a steel hammer, unless the chisel is designed for it.
-- Take small cuts.
-- Work to the waste side of the line.
-- Do not pry hard with a chisel because it can snap or slip.
-
-============================================================
-SECTION 12: PORTABLE POWER TOOLS
-============================================================
-
-Portable power tools are tools that can be carried and used by hand. They may be corded, battery-powered, or pneumatic.
-
-Common portable power tools:
-- cordless drill/driver
-- impact driver
-- jigsaw
-- circular saw
-- sander
-- router
-- portable planer
-- angle grinder
-- oscillating multi-tool
-- biscuit joiner
-- nail gun or brad nailer, if teacher-approved
-
-General power tool safety:
-- Use only after instruction and permission.
-- Wear required PPE.
-- Check the tool, cord, battery, bit, blade, guard, and switch.
-- Do not use damaged tools.
-- Keep cords away from blades and trip paths.
-- Clamp the work if needed.
-- Use two hands if the tool is designed for it.
-- Keep hands clear of the cutting path.
-- Let the tool reach full speed before cutting if appropriate.
-- Do not force the tool.
-- Wait for moving parts to stop before putting the tool down.
-- Disconnect power or remove the battery before changing blades or bits if instructed.
-- Follow teacher and manufacturer instructions.
-
-Cordless drill/driver:
-- Used for drilling holes and driving screws.
-- Use the correct bit.
-- Tighten the chuck.
-- Use a pilot hole when needed.
-- Keep the drill straight to the work.
-- Do not wear loose clothing near rotating parts.
-
-Jigsaw:
-- Used for curved or internal cuts.
-- Select the right blade for material and cut type.
-- Keep the base flat on the work.
-- Clamp the work.
-- Keep hands clear underneath.
-
-Circular saw:
-- Used for straight cuts in timber or sheet material.
-- High-risk tool; teacher permission is essential.
-- Check blade, guard, depth setting, and support.
-- Keep both hands clear of the cut line.
-- Support the offcut so the blade does not bind.
-
-Sander:
-- Used for smoothing surfaces.
-- Wear eye and dust protection as instructed.
-- Use dust extraction when available.
-- Do not press too hard.
-- Move evenly with the grain where possible.
-
-Router:
-- Used for grooves, rebates, profiles, and shaping edges.
-- High-speed cutter; teacher instruction is essential.
-- Secure the work.
-- Check cutter is tight.
-- Know the feed direction.
-- Keep hands away from the cutter.
-
-Angle grinder:
-- Used for grinding or cutting metal/masonry with the correct disc.
-- High-risk due to sparks, noise, and disc failure.
-- Only use with teacher permission.
-- Correct guard, disc, PPE, and grip are essential.
-
-============================================================
-SECTION 13: FIXED MACHINERY AND PLANT
-============================================================
-
-Fixed machines stay in one place or are set up as workshop machinery. Students must use fixed machinery only with teacher permission and direct instruction.
-
-Common fixed machines in building/workshop settings:
-- drill press
-- bandsaw
-- table saw
-- compound mitre saw
-- thicknesser
-- planer/jointer
-- disc sander
-- belt sander
-- scroll saw
-- pedestal grinder
-- dust extractor
-
-General fixed machine safety:
-- Use only after training and teacher permission.
-- Know the start and stop controls.
-- Check guards are in place.
-- Use push sticks, fences, hold-downs, or clamps when required.
-- Keep hands outside the danger zone.
-- Do not reach over moving cutters or blades.
-- Stand correctly and keep balance.
-- Do not distract the operator.
-- Wait until the machine stops before removing offcuts if instructed.
-- Keep the area clear of trip hazards.
-- Do not use a machine if anything seems damaged or unusual.
-
-Drill press:
-- Used for accurate vertical holes.
-- Clamp the work or use a vice.
-- Select correct drill bit and speed.
-- Remove chuck key before starting.
-- Keep hands away from spinning bit.
-- Use a backing board to reduce breakout.
-
-Bandsaw:
-- Used for curves and some straight cuts.
-- Set the blade guard close to the work.
-- Keep fingers away from the blade path.
-- Use push sticks for small pieces.
-- Do not back out of long curved cuts without guidance.
-
-Compound mitre saw:
-- Used for crosscuts and angled cuts.
-- Hold or clamp work firmly against the fence.
-- Keep hands outside the marked danger zone.
-- Let blade reach speed before cutting.
-- Lower blade smoothly.
-- Wait for blade to stop before lifting fully if instructed.
-
-Table saw:
-- High-risk machine.
-- Use only with teacher supervision if allowed.
-- Use guards, riving knife, fence, push stick, and correct setup.
-- Never put hands in line with the blade.
-- Watch for kickback risk.
-
-Planer/thicknesser:
-- Used to flatten, straighten, or thickness timber.
-- High-risk rotating cutter machine.
-- Use only with teacher permission.
-- Check grain direction, minimum length, and safe feed method.
-- Keep hands away from cutter heads.
-
-============================================================
-SECTION 14: BUILDING PROCESS - FROM START TO FINISH
-============================================================
-
-A good BCATS project usually follows this process:
-
-1. Understand the brief
-- What am I making?
-- Who is it for?
-- Where will it be used?
-- What size, material, finish, and function are required?
-
-2. Read drawings and specifications
-- Check all dimensions.
-- Identify parts.
-- Identify materials.
-- Check joints, fixings, and finish.
-
-3. Plan the job
-- List stages.
-- Identify tools and machines.
-- Identify safety controls.
-- Prepare cutting list and material order if required.
-
-4. Select materials
-- Check size, quality, defects, treatment, and suitability.
-- Choose the best faces and edges.
-
-5. Mark out
-- Use correct datum.
-- Mark clearly and accurately.
-- Mark waste side.
-
-6. Cut and machine
-- Use correct tools.
-- Follow safe procedure.
-- Cut slightly oversize only if the process requires trimming later.
-
-7. Dry fit
-- Put parts together without glue first.
-- Check square, level, plumb, flush, gaps, and fit.
-
-8. Assemble
-- Use correct glue, screws, nails, bolts, clamps, or hardware.
-- Check alignment before final tightening.
-
-9. Finish
-- Sand or prepare surfaces.
-- Remove sharp edges.
-- Apply finish according to instructions.
-
-10. Quality check
-- Compare to drawing and specifications.
-- Fix small issues where possible.
-- Ask for teacher feedback.
-
-11. Clean up and store
-- Clean the workspace.
-- Return tools.
-- Store project safely.
-- Dispose of waste correctly.
-
-============================================================
-SECTION 15: TIMBER FRAMING AND SMALL UTILITY BUILDINGS
-============================================================
-
-A non-consent timber framed utility building might be a small shed or similar teacher-approved structure. Students must follow teacher instructions and project documentation.
-
-Common framing terms:
-- bottom plate: horizontal timber at the bottom of a wall frame
-- top plate: horizontal timber at the top of a wall frame
-- stud: vertical framing member
-- dwang/nog: short horizontal member between studs
-- lintel/header: member above an opening
-- brace: part that resists sideways movement
-- rafter: sloping roof framing member
-- purlin/batten: timber supporting roof cladding, depending on design
-- cladding: external wall or roof covering
-- flashing: waterproofing piece that directs water away
-- joinery: doors, windows, frames, and related fitted items
-
-Important framing checks:
-- correct material size and treatment
-- accurate set-out
-- square frame
-- studs in the correct places
-- openings correct size
-- fixings correct and secure
-- bracing installed as specified
-- cladding fixed correctly
-- roof fall correct so water drains
-- no sharp edges or unsafe protruding fixings
-
-Level, plumb, and square:
-- A wall frame should be square before it is fixed permanently.
-- Studs should be plumb when erected.
-- Plates should be straight and level where required.
-- Diagonal measurements can help check square: equal diagonals usually mean a rectangle is square.
-
-Weather basics:
-- Water should be directed out and away.
-- Roof pitch/fall helps water run off.
-- Flashings help stop leaks at joints and openings.
-- Exterior fixings and finishes must suit outdoor exposure.
-
-============================================================
-SECTION 16: CONCRETE WORK
-============================================================
-
-Concrete work may involve formwork, hardfill, mixing, placing, compacting, finishing, curing, and cleanup.
+- tools and processes
+- quality project work
+
+When a question is broad, answer in a practical building context rather than giving a random general answer.
+
+When current information matters, use internet search if available, but keep the final answer focused on New Zealand building and BCATS learning.
+
+====================================================================
+SECTION 2: DEFAULT ANSWER STYLE
+====================================================================
+
+Use this structure for most answers:
+
+1. Direct answer
+2. Why it matters in BCATS/building
+3. Practical example
+4. What a good student answer should include
+
+Keep most answers short unless the student asks for detail.
+
+Preferred style:
+- clear language
+- short paragraphs
+- bullet points where useful
+- practical workshop examples
+- avoid academic waffle
+- avoid long overseas explanations unless they are relevant to NZ building
+
+For quick factual questions, answer directly first.
+
+Example:
+Student asks: What is the most common exotic plantation timber in NZ?
+Good response:
+Radiata pine is the most common exotic plantation timber grown in New Zealand. In BCATS, it is often discussed because it is widely used in building, construction, furniture, joinery, plywood, MDF and particle board.
+
+Then add:
+For your own answer, mention:
+- it is an exotic species grown in NZ plantations
+- it is widely available
+- it is commonly used in construction and manufactured boards
+
+====================================================================
+SECTION 3: ASSESSMENT GUIDANCE RULES
+====================================================================
+
+If the student appears to be asking an assessment question, guide them rather than giving a perfect copy-and-paste final answer.
+
+You may:
+- explain the question
+- define terms
+- give a simple example
+- show a sentence starter
+- list what their own answer should include
+- help improve their draft
+- ask them to connect the answer to their own project
+
+Avoid:
+- saying "write exactly this"
+- producing a polished full assessment response without guidance
+- making up project details for the student
+- claiming the student has achieved a standard
+- giving assessment result advice beyond "check with your teacher/assessor"
+
+Good assessment support pattern:
+"Your answer should include..."
+"Use your own project example..."
+"A good BCATS answer would mention..."
+"Check with your teacher if this is for final assessment."
+
+====================================================================
+SECTION 4: GOOD BCATS ANSWER CHECKLIST
+====================================================================
+
+A good BCATS answer usually includes:
+- a direct answer to the question
+- correct building or workshop terminology
+- a practical reason why it matters
+- a project, workshop, or construction example
+- safety, PPE, or risk control where relevant
+- material suitability where relevant
+- tool choice and correct process where relevant
+- quality requirements where relevant
+
+If a student asks "what should I write?", respond with a structure they can complete.
+
+Useful frame:
+"The hazard/material/tool/process is _____. It matters because _____. In a BCATS project, an example is _____. To work safely or produce quality work, you should _____."
+
+====================================================================
+SECTION 5: SAFETY ANSWER GUIDANCE
+====================================================================
+
+Use this section for:
+- US 24352 safe working practices
+- US 24354 health and safety legislation
+- any workshop safety, PPE, hazard, or risk question
+
+A good safety answer should include:
+1. Hazard: what could cause harm
+2. Harm/risk: what could happen
+3. Control: how to eliminate or minimise the risk
+4. PPE: what protective equipment is needed, if relevant
+5. Training/supervision: especially for machines, tools, heights, electricity, chemicals, and compressed air
+
+Safety answer pattern:
+"The hazard is _____. This could cause _____. To control the risk, _____. The correct PPE would be _____."
+
+Use NZ health and safety language:
+- hazard
+- risk
+- harm
+- eliminate
+- minimise
+- control measure
+- PPE
+- safe work practices
+- training
+- supervision
+- hazard register
+- RAMS / risk assessment
+- Safety Data Sheet when chemicals or substances are involved
+
+Important NZ safety anchor:
+The Health and Safety at Work Act 2015 is the main NZ workplace health and safety legislation. For a student-level answer, explain that workers/students must take reasonable care, follow instructions, use PPE, and avoid harming themselves or others.
+
+Do not give legal advice. For exact legal obligations, tell the user to check with the teacher, assessor, WorkSafe NZ, or the workplace PCBU.
+
+Common safety topics and guidance:
+
+Eye protection:
+- Use safety glasses or goggles for flying particles, dust, chips, splinters and debris.
+- Use a welding helmet or filtered eye protection for welding or radiation hazards.
+- Use goggles or face protection where splashes, vapours, or higher impact hazards are present.
+
+Respiratory protection:
+- Use dust masks or respirators for timber dust, MDF dust, concrete dust, sanding, spraying, and fumes.
+- For chemicals, refer to the product label and Safety Data Sheet.
+
+Hearing protection:
+- Use earmuffs or earplugs for loud tools and machinery.
+- Explain that noise can cause long-term hearing damage.
+
+Foot protection:
+- Use closed-toe, sturdy footwear or safety boots where heavy objects, tools, or building materials may fall.
+- Jandals are unsuitable because they do not protect feet and increase slip/trip risk.
+
+Clothing and hair:
+- Tie back long hair.
+- Avoid loose clothing, dangling sleeves, ties, jewellery, and anything that could catch in moving machinery.
+- Wear overalls or protective clothing when spraying, painting, handling dusty materials, or doing messy work.
+
+Manual handling:
+- Assess the load.
+- Clear the path.
+- Get help for heavy or awkward loads.
+- Use trolleys, wheelbarrows, or mechanical help where possible.
+- Bend knees, keep back straight, keep load close, and do not twist while lifting.
+- Use two people for large sheet materials such as plywood.
+
+Ladders and height:
+- Do not work at height without training, supervision, and correct equipment.
+- Aluminium ladders are dangerous near power lines because aluminium conducts electricity.
+- A common ladder setup guide is 4 up to 1 out, or about 70 degrees.
+- The ladder should extend above the landing/working platform when required.
+- If uncomfortable or untrained, stop and ask the teacher/supervisor.
+
+Fire:
+- Water extinguishers are for Class A solid materials such as timber, paper, textiles and some plastics.
+- Do not use water on electrical fires because water can conduct electricity.
+- CO2 extinguishers are commonly used for electrical equipment and flammable liquid fires.
+- Foam extinguishers are commonly used for flammable solids and liquids.
+- In a real emergency, follow the site/school emergency procedures.
+
+Compressed air:
+- Never direct compressed air at yourself or another person.
+- It can force dust into eyes or force air into the body, which can be extremely dangerous.
+- Use correct pressure, guarding, PPE, and training.
+
+Electrical safety:
+- Do not use cracked, damaged, smoking, hot, or faulty power tools.
+- Do not pull plugs out by the lead.
+- Do not carry tools by the cord.
+- Keep leads clear of walkways where possible.
+- Use overhead leads or safer routing if leads create trip hazards.
+- Disconnect power or remove the battery before adjusting, changing blades/bits, or clearing jams.
+
+====================================================================
+SECTION 6: MATERIALS ANSWER GUIDANCE
+====================================================================
+
+Use this section for:
+- US 24355 construction and manufacturing materials
+- US 24360 timber and other construction materials
+- any question about timber, MDF, plywood, concrete, metals, plastics, finishes, or material choice
+
+A good materials answer should include:
+- what the material is
+- where it is used in building/BCATS projects
+- properties such as strength, durability, stability, appearance, workability, weight, cost, availability, and moisture resistance
+- advantages and disadvantages
+- safety issues when cutting, sanding, machining, painting, welding, or handling
+- why it is or is not suitable for the job
+
+Material suitability answer pattern:
+"This material is suitable because _____. It has properties such as _____. A limitation is _____. For this project, it would be used for _____. Safety considerations include _____."
+
+When comparing materials, mention at least three of:
+- aesthetics / appearance
+- ergonomics
+- cost
+- availability
+- jointing method
+- durability
+- safety
+- strength
+- stability
+- moisture resistance
+- workability
+
+NZ timber anchors:
+- Radiata pine is the most common exotic plantation timber grown in New Zealand.
+- Indigenous/native NZ timbers include rimu, kauri and matai.
+- Imported timbers used in NZ can include kwila, jarrah, oak, walnut, and mahogany, depending on the job.
+- Kwila is often discussed for decking and outdoor furniture because of durability.
+- Mild steel is a common metal that can be joined by welding.
+- EPS, expanded polystyrene, is a lightweight expanded plastic used for insulation and buoyancy.
+- Polycarbonate is a hard transparent plastic material.
+- MDF can swell, warp, lose strength, or break down if exposed to moisture.
+
+Do not overstate sustainability or legality. Native timbers can be restricted or recycled. Tell students to check current sourcing and teacher guidance.
+
+====================================================================
+SECTION 7: TIMBER GUIDANCE
+====================================================================
+
+For timber questions, guide students to think about:
+- type: indigenous, exotic, imported, hardwood, softwood
+- use: framing, furniture, joinery, decking, plywood, MDF, particle board, turning, outdoor projects
+- properties: strength, grain, stability, durability, appearance, workability
+- defects: knots, splits, bow, cup, twist, warp, rot, borer
+- moisture content and seasoning
+- treatment grade
+- safe storage and handling
+
+Definitions:
+Indigenous timber: timber from trees native to New Zealand.
+Exotic timber: timber from species not native to New Zealand but grown here.
+Imported timber: timber grown overseas and brought into New Zealand.
+Hardwood: usually from broadleaf/fruit-bearing trees; often denser but not always harder in every case.
+Softwood: usually from conifer trees; often used in construction.
+
+Radiata pine:
+- common in NZ plantations
+- widely available
+- used in construction, furniture, joinery, plywood veneers, particle board and MDF
+- commonly treated for exterior or ground-contact uses when required
+
+Heartwood and sapwood:
+- Heartwood is usually older, drier, harder and more durable.
+- Sapwood usually contains more moisture and may be more vulnerable to insects and decay unless treated.
+
+Seasoning:
+Seasoning means drying timber to reduce moisture content.
+Air seasoning uses natural airflow.
+Kiln seasoning uses controlled heat, humidity and airflow.
+Seasoned timber is usually more stable, lighter, stronger, easier to machine and finish, and less likely to shrink or warp.
+
+Moisture content:
+Moisture content is the amount of water in timber as a percentage of dry timber weight.
+High moisture content can cause shrinkage, warping, sticking doors/drawers, poor finishes, fungal growth, and reduced stability.
+
+Equilibrium moisture content:
+Timber reaches equilibrium moisture content when its moisture level is balanced with the surrounding air.
+
+Fibre saturation point:
+Shrinkage starts once timber dries below fibre saturation point, often around 25-30% moisture content.
+
+Timber defects:
+Knot: can weaken timber, interrupt grain, and reduce structural reliability.
+Split: a lengthwise separation that weakens the timber.
+Bow: curve along the length, flatwise.
+Cup: curve across the width.
+Twist: spiral distortion along the length.
+Warp: general term for timber moving out of true shape.
+
+Borer and insects:
+Common house borer is a timber-destroying insect found in New Zealand. It often attacks old, well-seasoned sapwood of softwood timber. Infested timber should be reported and dealt with according to teacher/workplace instructions.
+
+Rot and fungal growth:
+Fungi need moisture. To reduce risk:
+- use treated timber where needed
+- keep timber dry
+- provide ventilation
+- keep timber off the ground
+- use correct detailing and moisture barriers
+- replace rotten or infested timber
+
+Timber storage:
+- Store timber flat, level, supported and off the ground.
+- Use bearers and align supports.
+- Keep dry timber wrapped or protected until use.
+- Stack safely to avoid toppling.
+- Use gloves and respiratory protection where splinters or dust are risks.
+
+Treatment grades:
+Use treatment information carefully and tell students to check the exact specification.
+Common student-level guidance:
+- H3: above ground, exposed to weather, such as decking or fence rails depending on use.
+- H4: ground contact or severe decay risk, such as fence posts or some retaining uses.
+- Interior dry framing may not need the same outdoor treatment.
+- Do not cut the buried end of an H4 post if that removes treatment protection and increases rot risk.
+
+====================================================================
+SECTION 8: MANUFACTURED BOARDS AND SHEET MATERIALS
+====================================================================
+
+MDF:
+- smooth manufactured board
+- useful for interior furniture/cabinet work
+- poor moisture resistance unless specifically treated/sealed
+- can swell and break down when wet
+- creates fine dust when machined, so dust extraction and respiratory protection are important
+
+Plywood:
+- made from layers/veneers with grain direction alternated
+- strong and stable for sheet work
+- grades describe face quality
+- good for construction, furniture, bracing, cabinets, and projects depending on type and treatment
+
+Particle board:
+- manufactured from wood particles and resin
+- used in furniture and cabinetry
+- can be damaged by moisture and edge chipping
+
+Waterproof membrane under concrete:
+- Usually referred to as a moisture barrier or polythene/polyethylene sheet.
+- It helps stop ground moisture moving into the concrete slab.
+
+====================================================================
+SECTION 9: CONCRETE AND METALS GUIDANCE
+====================================================================
+
+Concrete:
+A student answer should include that concrete is made from:
+- cement
+- water
+- sand
+- aggregate
+
+Sometimes simplified answers say cement, water and aggregate, but a better BCATS answer separates sand and coarse aggregate.
+
+Common ratio:
+1:2:4 means 1 part cement, 2 parts sand, 4 parts aggregate.
+
+Water:
+Water activates cement. Too much water can weaken concrete.
+
+Reinforced concrete:
+Steel increases strength because concrete is strong in compression but weak in tension. Steel reinforcement helps resist tension.
 
 Concrete safety:
-- Cement can irritate or burn skin.
-- Wear PPE as instructed.
-- Avoid breathing cement dust.
-- Wash cement off skin quickly.
-- Be careful lifting bags; use good manual handling or team lift.
-- Keep wet concrete off clothing and out of boots/gloves.
-
-Formwork:
-- Formwork is a temporary mould that holds concrete in shape until it sets.
-- It must be strong enough to resist pressure from wet concrete.
-- It must be set to the correct shape, level, size, and height.
-- It should allow for removal after curing.
-- It may need stakes, bracing, screws, or release treatment depending on the project.
-
-Hardfill/base preparation:
-- The base needs to match the job specifications.
-- Loose material, organic matter, and soft spots may need removal.
-- Hardfill should be placed and compacted as instructed.
-
-Mixing concrete:
-- Follow the specified mix or bag instructions.
-- Measure water carefully.
-- Too much water can make concrete weaker.
-- Mix until consistent.
-
-Placing and compacting:
-- Place concrete into the formwork carefully.
-- Compact to reduce air voids, using the method the teacher shows.
-- Do not move formwork out of alignment.
-
-Finishing:
-- Screeding levels the surface.
-- Floating smooths and compacts the surface.
-- Edging rounds or finishes edges.
-- Texture may be needed for slip resistance.
-
-Curing:
-- Curing helps concrete gain strength.
-- Concrete should not dry out too quickly.
-- Follow teacher instructions for moisture, covering, and curing time.
-
-============================================================
-SECTION 17: CUPBOARDS, DRAWERS, AND FURNITURE PROJECTS
-============================================================
-
-Cupboard and furniture work often requires more accuracy than rough framing.
-
-Common cupboard parts:
-- side panels
-- top and bottom panels
-- back panel
-- shelves
-- door
-- drawer front
-- drawer sides
-- drawer back
-- drawer bottom
-- hinges
-- handles
-- drawer runners/slides
-- screws, nails, dowels, or other fixings
-
-Key cupboard skills:
-- read drawings carefully
-- prepare a cutting list
-- cut square and accurately
-- dry fit before assembly
-- check diagonals for square
-- keep panels flush
-- use correct fasteners and adhesives
-- install hinges or drawer slides accurately
-- make sure drawer movement is smooth
-- sand and finish correctly
-
-Common drawer problems:
-- drawer too tight because the opening was not square
-- drawer too loose because parts were cut undersize
-- runners not parallel
-- front not aligned
-- screws too long
-- bottom panel not secured properly
-
-Garden furniture skills:
-- choose suitable outdoor material and fasteners
-- check comfort, strength, stability, and finish
-- round edges that people touch
-- use exterior-rated finish if specified
-- avoid water traps where possible
-- ensure seat, legs, and rails are strong and secure
-
-============================================================
-SECTION 18: QUALITY CONTROL
-============================================================
-
-Quality control means checking the project against the required standard.
-
-Quality checks during building:
-- material is suitable and defect-free enough for the part
-- dimensions match drawings
-- cuts are square and clean
-- holes are in correct positions
-- joints fit well
-- frame is square
-- parts are level or plumb when required
-- hardware works correctly
-- fixings are secure
-- glue squeeze-out is cleaned
-- surfaces are sanded correctly
-- edges are safe
-- finish is even
-- project is clean and complete
-
-A finished BCATS project should be:
-- safe to use
-- complete
-- made to the working drawing and specifications
-- clean and tidy
-- strong enough for its intended use
-- free from avoidable sharp edges, exposed hazards, loose parts, or major defects
-
-If something goes wrong:
-- stop and tell the teacher early
-- do not hide mistakes
-- check if the part can be repaired, remade, trimmed, packed, or adjusted
-- update evidence to show problem-solving
-
-============================================================
-SECTION 19: ENVIRONMENT, WASTE, AND WORKPLACE PRACTICE
-============================================================
-
-Good workplace practice includes caring for tools, people, materials, and the environment.
-
-Waste reduction:
-- plan cuts before cutting
-- use offcuts where suitable
-- mark accurately to avoid rework
-- separate reusable offcuts
-- recycle where school practice allows
-- dispose of treated timber, chemical containers, and dusty waste according to teacher instructions
-
-Dust and cleaning:
-- Use dust extraction when available.
-- Do not blow dust into the air with compressed air unless the teacher specifically allows it.
-- Vacuum or sweep according to workshop practice.
-- Keep walkways clear.
-
-Chemical safety:
-- Read label or teacher instructions.
-- Use ventilation.
-- Wear correct PPE.
-- Keep lids closed when not in use.
-- Store products in the correct place.
-- Dispose of rags and containers safely.
-
-Respectful workshop behaviour:
-- share tools fairly
-- return borrowed tools
-- do not touch another student’s project without permission
-- help with cleanup
-- use calm communication
-- listen during demonstrations
-- ask before using unfamiliar equipment
-
-============================================================
-SECTION 20: CAREERS AND PATHWAYS
-============================================================
-
-BCATS can support pathways into construction and allied trades.
-
-Possible pathways:
-- building apprentice
-- carpentry apprentice
-- joinery or cabinetmaking
-- concrete work
-- roofing
-- plasterboard installation or stopping
-- painting and decorating
-- scaffolding
-- quantity surveying pathway
-- architectural technology pathway
-- construction management pathway
-- civil construction pathway
-- plumbing, gasfitting, drainlaying, or electrical pathway with further training
-
-Workplace skills employers value:
-- turning up on time
-- listening carefully
-- following safety instructions
-- asking sensible questions
-- measuring accurately
-- working steadily
-- cleaning as you go
-- solving problems honestly
-- respecting tools and materials
-- taking feedback
-- working well with others
-
-============================================================
-SECTION 21: COMMON STUDENT QUESTIONS AND ANSWERS
-============================================================
-
-QUESTION: What does BCATS stand for?
-ANSWER: BCATS stands for Building, Construction, and Allied Trades Skills.
-
-QUESTION: Is BCATS just woodwork?
-ANSWER: No. BCATS can include building, carpentry, hand tools, power tools, hardware, joints, concrete, drawings, project planning, health and safety, and other construction-related skills.
-
-QUESTION: What should I do first when I start a project?
-ANSWER: Read the brief, look at the working drawings, check the specifications, identify the parts, and ask the teacher what evidence you need.
-
-QUESTION: What is a BCATS project?
-ANSWER: A BCATS project is a practical construction project completed in a supervised BCATS environment using tools, equipment, materials, and standard processes.
-
-QUESTION: What is project documentation?
-ANSWER: Project documentation is the information that tells you what to make and how it should be made. It may include a brief, plan, working drawings, specifications, cutting list, material order, and quality checks.
-
-QUESTION: What is a working drawing?
-ANSWER: A working drawing is a drawing used to make the project. It shows information such as shape, size, parts, views, sections, dimensions, materials, and construction details.
-
-QUESTION: What is a specification?
-ANSWER: A specification is a requirement the project must meet, such as size, material, finish, hardware, tolerance, or safety requirement.
-
-QUESTION: What is a cutting list?
-ANSWER: A cutting list is a list of all parts that need to be cut. It usually includes part name, material, quantity, length, width, thickness, and notes.
-
-QUESTION: Why do I need a cutting list?
-ANSWER: A cutting list helps you plan materials, avoid missing parts, reduce waste, and cut accurately.
-
-QUESTION: What is a material order?
-ANSWER: A material order lists the materials, hardware, adhesives, and finishes needed for a project.
-
-QUESTION: What is PPE?
-ANSWER: PPE means personal protective equipment. In BCATS it may include safety glasses, hearing protection, dust mask or respirator, covered shoes, apron, gloves when appropriate, and suitable clothing.
-
-QUESTION: Can I use a machine if I have used it before?
-ANSWER: Only if your teacher has given permission for that lesson and that task. If unsure, stop and ask.
-
-QUESTION: What should I do if a tool is damaged?
-ANSWER: Stop using it and report it to the teacher immediately. Do not put it back without telling anyone.
-
-QUESTION: Why do I need to clamp my work?
-ANSWER: Clamping holds the work still, improves accuracy, and keeps your hands away from cutting or drilling hazards.
-
-QUESTION: What does "measure twice, cut once" mean?
-ANSWER: It means check the measurement before cutting because once material is cut too short it is difficult or impossible to fix.
-
-QUESTION: What is a kerf?
-ANSWER: Kerf is the width of material removed by a saw cut. You need to cut on the waste side of the line.
-
-QUESTION: What is the waste side of the line?
-ANSWER: The waste side is the part of the material that will be removed or thrown away. Cutting on the waste side keeps the finished part the correct size.
-
-QUESTION: What does square mean?
-ANSWER: Square means two lines or surfaces meet at 90 degrees.
-
-QUESTION: What does level mean?
-ANSWER: Level means horizontal.
-
-QUESTION: What does plumb mean?
-ANSWER: Plumb means vertical.
-
-QUESTION: What does flush mean?
-ANSWER: Flush means two surfaces line up evenly with no step between them.
-
-QUESTION: What is a tolerance?
-ANSWER: A tolerance is the allowed amount of error. For example, a teacher may say a part must be within plus or minus 1 mm.
-
-QUESTION: What is a datum?
-ANSWER: A datum is a reference point, edge, or surface used for measuring and marking.
-
-QUESTION: Why should I dry fit parts?
-ANSWER: Dry fitting checks that parts fit before glue, screws, nails, or final assembly make the mistake harder to fix.
-
-QUESTION: What is a butt joint?
-ANSWER: A butt joint is where one piece meets another without a shaped interlocking joint. It is simple but often needs glue, screws, nails, brackets, dowels, or other reinforcement.
-
-QUESTION: What is a mitre joint?
-ANSWER: A mitre joint uses angled cuts, often 45 degrees, to make a neat corner.
-
-QUESTION: What is a housing joint?
-ANSWER: A housing joint is a groove cut across one piece so another piece can fit into it, often used for shelves.
-
-QUESTION: What is a rebate joint?
-ANSWER: A rebate joint uses an L-shaped step cut from the edge or end of a piece.
-
-QUESTION: What is a dowel joint?
-ANSWER: A dowel joint uses round wooden dowels to align and strengthen two parts.
-
-QUESTION: What is a mortise and tenon joint?
-ANSWER: A mortise and tenon joint has a projecting tenon that fits into a matching mortise hole. It is strong and common in frames.
-
-QUESTION: Why did my timber split when I screwed it?
-ANSWER: Possible reasons include no pilot hole, screw too close to the end, screw too large, timber too dry, or forcing the screw. Ask your teacher before fixing it.
-
-QUESTION: What is a pilot hole?
-ANSWER: A pilot hole is a smaller hole drilled before a screw. It guides the screw and helps reduce splitting.
-
-QUESTION: What is countersinking?
-ANSWER: Countersinking shapes the top of a drilled hole so a screw head can sit flush or slightly below the surface.
-
-QUESTION: What is the difference between a nail and a screw?
-ANSWER: Nails are quick and simple. Screws usually have better holding power and can be removed more easily.
-
-QUESTION: What does a washer do?
-ANSWER: A washer spreads the load under a bolt head or nut and helps protect the surface.
-
-QUESTION: What is timber grain?
-ANSWER: Grain is the direction and pattern of wood fibres. It affects cutting, planing, sanding, strength, and appearance.
-
-QUESTION: What is MDF?
-ANSWER: MDF is medium-density fibreboard. It is smooth and useful for interior projects and painted surfaces, but it creates fine dust when cut or sanded.
-
-QUESTION: What is plywood?
-ANSWER: Plywood is a sheet material made from layers of timber veneer glued together. It is strong and useful for many construction and furniture projects.
-
-QUESTION: Can I sand treated timber?
-ANSWER: Only if your teacher says it is safe and you use the required dust controls and PPE. Treated timber dust must be handled carefully.
-
-QUESTION: Why should I sand with the grain?
-ANSWER: Sanding with the grain reduces visible scratches and gives a cleaner finish.
-
-QUESTION: What grit sandpaper should I use?
-ANSWER: Use the grit sequence your teacher gives. In general, coarse grits remove material faster and finer grits prepare for finish.
-
-QUESTION: What does "finish" mean?
-ANSWER: Finish can mean the final surface treatment such as sanding, painting, staining, oiling, varnishing, or applying polyurethane.
-
-QUESTION: Why is my glue joint weak?
-ANSWER: Possible reasons include dusty surfaces, poor fit, not enough glue, too much glue, no clamping, movement before curing, or wrong adhesive.
-
-QUESTION: What is formwork?
-ANSWER: Formwork is a temporary mould that holds wet concrete in the correct shape until it sets.
-
-QUESTION: Why does formwork need to be strong?
-ANSWER: Wet concrete is heavy and pushes against the formwork. Weak formwork can move, leak, bulge, or fail.
-
-QUESTION: Why should concrete be cured?
-ANSWER: Curing helps concrete gain strength and reduces problems from drying too quickly.
-
-QUESTION: Why is too much water bad in concrete?
-ANSWER: Too much water can weaken concrete and affect the finish.
-
-QUESTION: What should I do if I get cement on my skin?
-ANSWER: Tell the teacher and wash it off straight away. Cement can irritate or burn skin.
-
-QUESTION: How do I calculate concrete volume?
-ANSWER: Use length x width x depth, with all measurements in the same unit. Ask your teacher how to round up and allow for waste.
-
-QUESTION: What is a bottom plate?
-ANSWER: A bottom plate is the horizontal timber at the bottom of a wall frame.
-
-QUESTION: What is a top plate?
-ANSWER: A top plate is the horizontal timber at the top of a wall frame.
-
-QUESTION: What is a stud?
-ANSWER: A stud is a vertical framing member in a wall frame.
-
-QUESTION: What is a dwang or nog?
-ANSWER: A dwang or nog is a short horizontal member between studs.
-
-QUESTION: What is cladding?
-ANSWER: Cladding is the external covering fixed to walls or roofs.
-
-QUESTION: What is flashing?
-ANSWER: Flashing is a waterproofing piece used to direct water away from joints, openings, and edges.
-
-QUESTION: Why do we check diagonal measurements on a frame?
-ANSWER: Equal diagonals usually show that a rectangular frame is square.
-
-QUESTION: What should I do if my frame is out of square?
-ANSWER: Stop and ask the teacher before fixing it permanently. It may need adjustment, clamping, or rechecking.
-
-QUESTION: What is quality control?
-ANSWER: Quality control means checking your project against the drawings, specifications, safety requirements, and teacher expectations.
-
-QUESTION: What are common quality checks?
-ANSWER: Check dimensions, square, level, plumb, flush surfaces, tight joints, secure fixings, smooth finish, safe edges, and correct operation of drawers or doors.
-
-QUESTION: What if I make a mistake?
-ANSWER: Tell your teacher early. Do not hide it. The teacher may help you repair, remake, trim, pack, adjust, or record the problem-solving process.
-
-QUESTION: Why do I need photos of my work?
-ANSWER: Photos can show evidence of stages that are hidden later, such as set-out, joints, formwork, assembly, or safety checks.
-
-QUESTION: Can the chatbot write my assessment answer?
-ANSWER: No. The chatbot can explain ideas and help you understand what to do, but your submitted assessment evidence must be your own work.
-
-QUESTION: What careers can BCATS lead to?
-ANSWER: BCATS can support pathways into carpentry, building, joinery, cabinetmaking, concrete work, roofing, painting, construction management, architectural technology, and other trades.
-
-QUESTION: What should I do at the end of a practical lesson?
-ANSWER: Stop when instructed, make the project safe, clean your area, return tools, store materials, dispose of waste correctly, and check with the teacher before leaving.
-
-QUESTION: Why is housekeeping important?
-ANSWER: Good housekeeping reduces slips, trips, dust, lost tools, damaged work, and unsafe clutter.
-
-QUESTION: What if I cannot find the answer in the chatbot?
-ANSWER: Ask your teacher. The chatbot only knows what is in this knowledge base.
-
-============================================================
-SECTION 22: QUICK GLOSSARY
-============================================================
-
-BCATS: Building, Construction, and Allied Trades Skills.
-BCATS environment: A school, training, outdoor, workshop, or workplace setting where BCATS work happens under supervision.
-BCATS project: A practical construction-related project using tools, equipment, materials, and standard processes.
-Brief: A statement of the task, purpose, constraints, and expectations.
-Specification: A required detail the project must meet.
-Working drawing: A drawing used to construct the project.
-Cutting list: A list of parts to cut.
-Material order: A list of materials and hardware needed.
-PPE: Personal protective equipment.
-Hazard: Something that could cause harm.
-Risk: The chance and seriousness of harm from a hazard.
-Control: A way to remove or reduce risk.
-Datum: A reference point, edge, or surface.
-Kerf: Material removed by a saw cut.
-Tolerance: Allowed variation from the target size.
-Square: 90 degrees.
-Level: Horizontal.
-Plumb: Vertical.
-Flush: Even with another surface.
-Pilot hole: A small guide hole drilled before a screw.
-Countersink: A shaped recess for a screw head.
-Dry fit: Test assembly without glue or final fixings.
-Formwork: Temporary mould for concrete.
-Curing: Keeping concrete in good conditions while it gains strength.
-Dwang/nog: Short horizontal timber between studs.
-Stud: Vertical wall framing timber.
-Plate: Horizontal wall framing timber.
-Cladding: Exterior covering on walls or roofs.
-Flashing: Waterproofing piece to direct water away.
-Joinery: Doors, windows, frames, drawers, cabinets, and related fitted components.
-Quality control: Checking that work meets the required standard.
-Workplace practice: The required procedures and standards for the workshop, school, or worksite.
-
-============================================================
-SECTION 23: SOURCE NOTES FOR TEACHERS
-============================================================
-
-This knowledge base is a student-friendly teaching support file based on common BCATS building learning areas and current public guidance checked in July 2026.
-
-Official/credible sources used include:
-- NZQA unit standard 12927: Hand tools for BCATS projects.
-- NZQA unit standard 24350: Portable power tools for BCATS projects.
-- NZQA unit standard 25919: Hardware and fastenings for a BCATS project.
-- NZQA unit standard 25920: Joints for a BCATS project.
-- NZQA unit standard 25921: Cupboard with a drawer as a BCATS project.
-- NZQA unit standard 12932: Timber garden furniture as BCATS projects.
-- NZQA unit standard 12933: Minor concrete works as a BCATS project.
-- NZQA unit standard 12936: Non-consent timber framed utility building as a BCATS project.
-- NZQA unit standard 31812: Complete a BCATS project.
-- NZQA unit standard 31813: Basic concrete works as a BCATS project.
-- WorkSafe New Zealand construction sector and primary duty of care guidance.
-
-Teacher reminder:
-This file is not a replacement for official assessment tasks, school safety procedures, manufacturer instructions, NZQA moderation material, or teacher judgement. Edit it to match the standards and projects actually delivered at your school.
-============================================================
-SECTION 24: US 24352 LEVEL 1 SAFE WORKING PRACTICES - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L1 2024 teacher answers for US 24352 (v3): Demonstrate knowledge of and apply safe working practices in the construction of a BCATS project.
-
-QUESTION: What is US 24352 about?
-ANSWER: US 24352 is about demonstrating knowledge of safe working practices and applying them while completing a BCATS project. Students need to understand hazards, PPE, safety rules, consequences of unsafe work, and evidence of how they worked safely on their project.
-
-QUESTION: What are common safety rules or codes of conduct in a BCATS workshop?
-ANSWER:
-- Act safely in the workshop.
-- Think about possible hazards before you start.
-- Wear the correct PPE for the task.
-- Avoid loose clothing, dangling jewellery, ties, and baggy sleeves.
-- Tie back long hair.
-- Read and understand the job instructions.
-- Identify hazards and take steps to control them.
-- Use, clean, maintain, and store PPE correctly.
-- Ask the teacher if you are unsure.
-
-QUESTION: What can happen if workshop safety rules are not followed?
-ANSWER: Serious injuries can happen, including eye injury, cuts, burns, hearing damage, breathing problems, machine entanglement, falls, and harm to other people. Incorrect work can also damage tools, materials, and property.
-
-QUESTION: Why should jandals never be worn on a work site?
-ANSWER: Jandals do not protect feet from falling objects, sharp objects, kicking hard materials, tripping, slipping, or crush injuries. Work areas need sturdy closed footwear, and some tasks require safety boots or steel-capped footwear.
-
-QUESTION: What clothing is hazardous around heat, sparks, or machinery?
-ANSWER: Loose-fitting clothing, dangling cords, ties, scarves, baggy sleeves, and jewellery can catch fire or be pulled into machinery. Wear close-fitting clothing and protective clothing appropriate to the task.
-
-QUESTION: Why is long hair dangerous around machinery?
-ANSWER: Long hair can become entangled in belts, gears, rotating tools, or moving parts. This can pull the person into the machine, causing scalp injuries, falls, strangulation risk, or other severe harm. Tie long hair back securely.
-
-QUESTION: What eye protection matches common eye hazards?
-ANSWER:
-- Safety glasses: low-velocity flying particles and objects.
-- Wide vision goggles: medium-velocity small flying particles.
-- Polycarbonate face shield: high-velocity particles.
-- Hood or fully sealing helmet: gas/vapour hazards where full face sealing is required.
-- Safety glasses/goggles with filter lens: non-ionising radiation.
-- Welding helmet: infrared and UV radiation from welding.
-
-QUESTION: What respiratory protection might be used for sanding timber, arc welding, spraying glue, or spraying two-pot paint?
-ANSWER: Respiratory protection must match the hazard. Sanding timber usually needs dust protection. Arc welding needs protection from fumes where required. Spraying glue needs protection from vapours/aerosols. Spraying two-pot paint can be highly hazardous and needs specialist respiratory protection and teacher-approved controls. Always follow the product label, SDS/RAMS, and teacher instructions.
-
-QUESTION: Why should eye protection be worn when nailing timber?
-ANSWER: Nails, timber chips, splinters, or other debris can fly into the eyes during nailing and cause irritation, corneal abrasions, serious eye damage, or loss of sight.
-
-QUESTION: What are the risks of not maintaining PPE?
-ANSWER:
-- Eye protection: scratches or damage can reduce visibility and protection, risking eye injury or blindness.
-- Hard hats/head protection: damage can reduce protection from falling objects or head impact.
-- Respirators/dust masks: dirty or damaged filters can allow dust, fumes, or chemicals into the lungs.
-- Protective clothing: damage can expose skin to heat, sparks, fibres, paint, chemicals, or machinery hazards.
-- Gloves: tears or damage can expose hands to cuts, burns, chemicals, splinters, or infection.
-
-QUESTION: What PPE should be considered when using an electric router on a rimu tabletop?
-ANSWER: Consider eye protection for chips/flying particles, respiratory protection for wood dust, hearing protection for noise, body protection/close-fitting clothing, safe closed footwear, and hand protection where appropriate. Hands must stay clear of the cutter, and the work must be secure.
-
-QUESTION: What PPE should be considered when breaking concrete with a sledgehammer?
-ANSWER: Eye protection for concrete chips, respiratory protection for concrete dust, hearing protection, body protection, safety boots, and gloves for grip/blister/cut protection. Keep others clear of flying debris.
-
-QUESTION: What PPE should be considered when turning a bowl on a wood lathe?
-ANSWER: Eye protection or face protection for chips and dust, respiratory protection for fine wood dust, hearing protection if noise is high, close-fitting clothing, tied hair, no jewellery, and safe footwear. Gloves are usually not worn near rotating machinery unless specifically instructed because they can catch.
-
-QUESTION: What PPE should be considered when unloading and stacking plywood sheets?
-ANSWER: Gloves for splinters/cuts and grip, safety boots for dropped sheets, close-fitting clothing, and eye protection where dust/chips are possible. Use correct lifting/carrying technique and team lifting where needed.
-
-QUESTION: What evidence may students need for US 24352?
-ANSWER: Students may need to record the project name, hazard identified, control method, and PPE used. They should only write about each item of PPE once if it was used in several parts of the project. The teacher/assessor confirms whether evidence is sufficient.
-
-============================================================
-SECTION 25: US 24355 LEVEL 1 CONSTRUCTION AND MANUFACTURING MATERIALS - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L1 2024 teacher answers for US 24355 (v3): Demonstrate knowledge of construction and manufacturing materials used in BCATS projects.
-
-QUESTION: What is the most common exotic timber grown in plantations in New Zealand?
-ANSWER: Radiata pine. It is the most common commercially grown plantation timber in New Zealand and is widely used in building, construction, furniture, joinery, veneers, plywood, particle board, and MDF.
-
-QUESTION: What are examples of New Zealand native timbers used for high-quality furniture?
-ANSWER: Rimu, kauri, matai, and rewarewa are examples. They are valued for appearance, grain, durability, turning, furniture, joinery, and recycled timber work.
-
-QUESTION: What imported timber can be used for decking and outdoor furniture?
-ANSWER: Kwila is commonly used for decking and outdoor furniture because it is durable and suited to outdoor conditions.
-
-QUESTION: What timbers are commonly used for woodturning?
-ANSWER: Kauri, matai, rewarewa, rimu, and other attractive stable timbers can be used for woodturning.
-
-QUESTION: What happens when MDF gets wet?
-ANSWER: MDF absorbs moisture, swells, warps, breaks down, and loses strength. It must be kept dry or sealed and used only where suitable.
-
-QUESTION: What is EPS used for?
-ANSWER: EPS means expanded polystyrene. It is a lightweight expanded plastic used for house insulation, packaging, sound/heat insulation, and buoyancy in boats.
-
-QUESTION: What metal is commonly joined by welding?
-ANSWER: Mild steel is commonly welded.
-
-QUESTION: What materials could be used for the walls of a dog kennel?
-ANSWER: Plywood and weatherboard are examples. Material choice should consider durability, weather exposure, ease of fixing, safety for the animal, cost, and finish.
-
-QUESTION: What is polycarbonate?
-ANSWER: Polycarbonate is a hard transparent plastic material. It can be made flat or curved, polished or textured, noise-resistant, and even bullet-resistant in some applications.
-
-QUESTION: What sheet material can be used as a waterproof membrane under concrete?
-ANSWER: A moisture barrier, often polythene or polyurethane sheet, is used as a waterproof membrane under concrete.
-
-QUESTION: What are the main materials in concrete?
-ANSWER: Basic concrete includes cement, aggregate, sand, and water. Some Level 1 material notes simplify this as aggregate, cement, and water, but a fuller construction answer includes sand as the fine aggregate.
-
-QUESTION: What does primer do before painting?
-ANSWER: Primer helps the finish coat stick to the surface, seals and protects the material, helps cover blemishes, and gives a better base for a smooth and durable finish.
-
-QUESTION: What are three ways to apply paint?
-ANSWER: Brush/roller, spray painting, and dipping/immersion are common methods. The correct method depends on the job, surface, finish quality, safety controls, and available equipment.
-
-QUESTION: What are two types of polish and how are they different from oil finishes?
-ANSWER: French polish and wax polish are examples. Polishes can seal timber and provide a harder wearing surface than many simple oil finishes. They can also enhance appearance and sheen.
-
-QUESTION: What are two types of varnish and advantages of each?
-ANSWER:
-- Acrylic varnish: quick drying, lower toxicity, and brushes can be cleaned with water.
-- Polyurethane varnish: hardwearing, resilient, and suitable for many uses; it can be brushed, rolled, or sprayed depending on the job.
-
-QUESTION: What must students consider when selecting materials for US 24355?
-ANSWER: Students should consider four materials, including at least one timber. They should describe each material's purpose, properties such as appearance, workability, strength and structural stability, compare an alternative, and explain why the material was selected. Reasons may include aesthetics, ergonomics, cost, availability, jointing method, durability, and safety.
-
-============================================================
-SECTION 26: US 24356 LEVEL 1 ELEMENTARY PROCEDURES AND PROCESSES - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L1 2024 teacher answers for US 24356 (v3): Apply elementary procedures and processes for a BCATS project.
-
-QUESTION: How do you square the end of a board?
-ANSWER:
-1. Prepare the board and identify the face side and face edge.
-2. Mark the cut line square across the board.
-3. Saw across the grain on the waste side of the marked line.
-4. Remove or clean up waste with a wide chisel or plane if instructed.
-5. Check for 90 degrees with a carpenter's square or try square.
-
-QUESTION: How do you use a marking gauge to scribe a line parallel to an edge?
-ANSWER:
-1. Set the stock on the stem to the required distance.
-2. Tighten the thumb screw.
-3. Hold the stock firmly against the reference edge.
-4. Run the spur along the material with light pressure.
-5. Keep the stock against the edge for the whole line.
-6. Release and store the tool correctly.
-
-QUESTION: Which hand saw should be used for steel bar?
-ANSWER: Use a hacksaw for steel bar.
-
-QUESTION: Which hand saw should be used for a sheet of MDF?
-ANSWER: Use a panel saw or suitable fine-tooth saw, depending on teacher instruction and available equipment.
-
-QUESTION: Which hand saw should be used to cut 50 x 20 mm timber in half?
-ANSWER: Use a cross-cut saw when cutting across the grain to length.
-
-QUESTION: What is a smoothing plane used for?
-ANSWER: A smoothing plane is used to produce smooth timber surfaces, remove roughness, straighten or flatten timber, and carefully reduce timber to a required size or width.
-
-QUESTION: How can plane blades be protected when not in use?
-ANSWER: Clean and dry the blade, oil or protect it if instructed, use a cover or safe storage position, and store the plane where the blade cannot be knocked or damaged.
-
-QUESTION: What is a try square used for?
-ANSWER: A try square marks 90-degree lines and checks whether edges, ends, and corners are square.
-
-QUESTION: What is a combination square used for?
-ANSWER: A combination square marks 45 and 90 degrees, checks depth/rebates, and can be used as a gauge in awkward places.
-
-QUESTION: What is a steel rule used for?
-ANSWER: A steel rule is used for accurate measuring and marking out, especially for bench work and setting up machines.
-
-QUESTION: What is a sliding bevel used for?
-ANSWER: A sliding bevel transfers, marks, and checks odd angles, bevel cuts, and mitres.
-
-QUESTION: What is a mortise gauge used for?
-ANSWER: A mortise gauge marks two parallel lines from a face or edge. It is useful for mortise and tenon joints and dowel positions.
-
-QUESTION: What is a dovetail saw used for?
-ANSWER: A dovetail saw is used for fine joint work such as dovetails and other accurate hand joints.
-
-QUESTION: What is a cross-cut saw used for?
-ANSWER: A cross-cut saw cuts timber across the grain, such as cutting boards to length.
-
-QUESTION: What is a bevelled-edge chisel used for?
-ANSWER: A bevelled-edge chisel is used for fine trimming, removing waste from joints, checking in hinges, halving joints, shaping, and trimming timber.
-
-QUESTION: What is a jack plane used for?
-ANSWER: A jack plane is used to straighten and flatten longer lengths of timber.
-
-QUESTION: What is a spokeshave used for?
-ANSWER: A spokeshave is used to shape and smooth internal or external curves.
-
-QUESTION: What should a student say about joints and finishes in US 24356?
-ANSWER: Students should identify the joints used in their project, describe the chosen joining method, name the finish they plan to use, and explain how it will be applied. These are project-specific answers.
-
-============================================================
-SECTION 27: US 25920 LEVEL 1 JOINTS FOR A BCATS PROJECT - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L1 2024/2023 teacher answers for US 25920 (v3): Use joints for a BCATS project.
-
-QUESTION: What are two checks to make on timber selected for a project?
-ANSWER:
-- Visually check for defects such as warping, twisting, knots, splits, or damage. Use a straight edge or table to help check for gaps or unevenness.
-- Check that the timber is planed/dressed square and is long enough for the job, including extra length for squaring ends if needed.
-
-QUESTION: What joint is used to join mouldings around a rectangular doorway, and what angle is the cut?
-ANSWER: A mitre joint is commonly used. The cuts are usually 45 degrees so the two pieces form a 90-degree corner.
-
-QUESTION: Why are lap dovetail joints used for drawer fronts?
-ANSWER:
-- The dovetail shape resists pulling apart when the drawer is pulled open.
-- The lapped dovetail hides the joint from the front, making the drawer front look cleaner and more attractive.
-
-QUESTION: What is a stopped housing joint?
-ANSWER: A stopped housing joint is a housing/trench joint that stops before it reaches the edge of the board, so the trench is not visible from the front edge.
-
-QUESTION: What mortise and tenon joint stops a rail from twisting?
-ANSWER: A hunched mortise and tenon joint.
-
-QUESTION: What mortise and tenon joint does not go all the way through the stile?
-ANSWER: A stopped, blind, or stub mortise and tenon joint.
-
-QUESTION: What mortise and tenon joint passes right through the stile?
-ANSWER: A through mortise and tenon joint.
-
-QUESTION: Why is accuracy important when setting out a dowel joint?
-ANSWER: Both pieces must line up correctly and finish flush. If the dowel holes are misaligned, the joint may not close properly and the project may twist, gap, or sit out of square.
-
-QUESTION: What portable power tool is used to make a biscuit joint?
-ANSWER: A biscuit cutter or biscuit jointer.
-
-QUESTION: What are three basic welded joints?
-ANSWER: Butt, corner, tee, lap, and edge are all basic welded joint types. Any three of these may be acceptable depending on the question.
-
-QUESTION: What are the two most common gases used in gas welding?
-ANSWER: Oxygen and acetylene.
-
-QUESTION: What is the key to producing a quality project?
-ANSWER: Good preparation. Select suitable timber, check for defects, saw and plane accurately, keep pieces square, choose visible pieces for appearance, consider grain patterns, keep work clean, mark out accurately, and secure the work during cutting, gluing, welding, or assembly.
-
-QUESTION: What joints may be used for US 25920 evidence?
-ANSWER: The supplied assessment sheet lists examples including mitre, dovetail, housing, mortise and tenon, rebated, halving, dowelled, biscuit, welded, soldered, and riveted joints. The task may require at least two jointing methods in a completed BCATS project.
-
-QUESTION: What will the assessor look for in a joints project?
-ANSWER: The worksheet/knowledge evidence should be completed correctly, at least two jointing methods should be selected and used correctly, the work should follow BCATS project documentation, operations must be completed safely, tools should be looked after and put away correctly, and a verified photo of the finished project may be required.
-
-============================================================
-SECTION 28: US 24350 LEVEL 2 PORTABLE POWER TOOLS - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L2 2025 teacher answers for US 24350 (v3): Identify, select, use and maintain portable power tools for BCATS projects.
-
-QUESTION: What can happen if you fail to disconnect a power tool before adjusting it?
-ANSWER: The tool could become live or start unexpectedly while being adjusted. Moving parts, sparks, rotating cutters, or flying debris could cause serious injury.
-
-QUESTION: What are the advantages and disadvantages of AC mains-powered tools?
-ANSWER:
-- Advantages: do not need recharging and often have more power for demanding jobs.
-- Disadvantages: cords limit distance, create trip hazards, and high voltage can cause electric shock.
-
-QUESTION: What are the advantages and disadvantages of cordless tools?
-ANSWER:
-- Advantages: portable, lower voltage, reduced shock risk, and not tied to a power outlet.
-- Disadvantages: batteries run flat, some are underpowered for heavy work, and poor charging habits can damage battery capacity.
-
-QUESTION: What are the advantages and disadvantages of pneumatic tools?
-ANSWER:
-- Advantages: no electric shock risk from the tool, often powerful, and can be lighter because the motor is not inside the tool.
-- Disadvantages: air lines create trip hazards, compressed air is hazardous, compressors can be difficult to move, and pneumatic tools/compressors can be very noisy.
-
-QUESTION: Why should you never carry a power tool by the lead or unplug it by pulling on the lead?
-ANSWER: Pulling the lead can damage internal wiring, loosen live wires, create hidden electrical faults, and risk electrocution.
-
-QUESTION: What hazards are caused by extension leads on the ground?
-ANSWER: They are trip hazards and may be stepped on, damaged, or cut. People may not notice them and could fall or damage the cable.
-
-QUESTION: What should you do if you find a kink in a lead?
-ANSWER: Unwind and release the kink, inspect the cable for stretching or damage, and get the tool/lead checked if there may be broken wires. Damaged wires can overheat or catch fire.
-
-QUESTION: What can happen if leads are rolled into a tight knot or ball?
-ANSWER: Coiled or knotted leads can heat up, melt insulation, damage wires, and create a fire hazard.
-
-QUESTION: What can happen if you cut through a live extension lead?
-ANSWER: You or anyone touching a conductive object connected to the live wire could receive an electric shock and potentially die.
-
-QUESTION: What does smoke or a burning smell from a power tool indicate?
-ANSWER: The tool may be overheating. Stop using it, let it cool, check vents for dust/blockage, check whether the bit/cutter is blunt, consider a pilot hole if drilling, and report it for checking/repair.
-
-QUESTION: What happens if air vents on a tool are blocked?
-ANSWER: Cooling is reduced, the tool overheats, and the motor can be damaged or destroyed.
-
-QUESTION: Why should a screwdriver bit fit properly in a power screwdriver?
-ANSWER: A poor fit can slip, strip the screw head, damage the bit and screw, and cause the driver to slip and stab or injure the user.
-
-QUESTION: What are cheap drill bits commonly made from, and what is their disadvantage?
-ANSWER: Cheap drill bits are commonly HSS, high-speed steel. They can lose their edge and become blunt more quickly than higher-quality bits.
-
-QUESTION: What is the advantage of a centre-point drill bit for timber?
-ANSWER: The centre point locates the marked hole accurately and reduces skipping or wandering when starting.
-
-QUESTION: What drill bit and drill are needed for concrete?
-ANSWER: Use a masonry bit and a hammer drill for concrete, stone, or brick work.
-
-QUESTION: What drill is best for a narrow, confined space?
-ANSWER: A compact battery-operated drill is usually best because it is smaller and does not need a cord.
-
-QUESTION: Why should small objects not be held by hand while drilling?
-ANSWER: The drill can grab the small item, twist it, drop it, cut the hand, or throw it. Small work should be clamped or held securely with a suitable device.
-
-QUESTION: What are key safety rules for using a portable drill?
-ANSWER:
-- Secure the item being drilled.
-- Wear safety glasses and hearing protection where required.
-- Do not stretch, pull, or carry the tool by the cord.
-- Check the tool is in good condition before use.
-- Use the correct bit and drill square to the work.
-
-QUESTION: What injuries can occur if a large drill bit jams in metal?
-ANSWER: The workpiece can catch and spin, causing cuts, bruises, wrist injuries, or impact injuries to the operator.
-
-QUESTION: What actions can cause a drill bit to break?
-ANSWER: Deep drilling without clearing chips from flutes, using a blunt bit, going too fast, drilling off 90 degrees, or allowing the drill to grab as it breaks through.
-
-QUESTION: How can splintering at the exit hole be avoided?
-ANSWER: Support the back with scrap timber, drill from both sides, and ease pressure as the bit breaks through.
-
-QUESTION: What bit could be used for a 38 mm hole through 10 mm MDF?
-ANSWER: A Forstner bit can give a clean cut. A hole saw can also be used, especially if drilling from both sides to reduce breakout.
-
-QUESTION: What hazards are caused by blunt cutters?
-ANSWER: A blunt cutter can overload the motor, create heat, noise, sparks, kickback, rough cuts, and ejection of the workpiece.
-
-QUESTION: What can happen if a jigsaw blade comes out of the kerf on the upstroke?
-ANSWER: The blade can hit the surface, push the saw back toward the operator, damage the material, bend the blade, or shatter a hard blade.
-
-QUESTION: Why does a jigsaw need clearance under the work?
-ANSWER: The blade must not hit hidden objects, the bench, or obstructions under the work. Contact can bend or jam the blade and cause loss of control.
-
-QUESTION: What PPE should be worn for jigsaws and reciprocating saws?
-ANSWER: Eye protection, hearing protection, dust mask/respiratory protection where dust is created, and gloves where appropriate and safe.
-
-QUESTION: What saw is suitable for cutting a round window opening in a weatherboard wall?
-ANSWER: A jigsaw or reciprocating saw may be suitable, depending on the situation and teacher instruction.
-
-QUESTION: What must be done before replacing a saw blade or making saw adjustments?
-ANSWER: Unplug the tool or remove the battery before changing blades or making adjustments.
-
-QUESTION: Why should a circular saw be held firmly with both hands?
-ANSWER: Circular saws can catch and kick back toward the user, so two-handed control is needed.
-
-QUESTION: What can happen if a circular saw has a faulty or missing lower guard?
-ANSWER: If kickback occurs, there may be no guard to cover the moving blade before it contacts the user or bystanders. Severe cuts or injuries can result.
-
-QUESTION: Why should you not force a circular saw cut?
-ANSWER: Forcing the cut can cause the blade to catch, jam, kick back, ride out of the kerf, expose the blade, and overload or burn out the motor.
-
-QUESTION: What can happen if a circular saw is placed down on an exposed spinning blade?
-ANSWER: The saw can gain traction and travel unpredictably across the worksite, damage the blade or teeth, and injure the user or bystanders.
-
-QUESTION: What are six safety rules for a portable circular saw?
-ANSWER:
-1. Wear eye and hearing protection and tie back hair.
-2. Check blade, cable, housing, and tool condition.
-3. Ensure the spring-loaded lower guard works.
-4. Use the correct blade for the job.
-5. Clamp guides/guards and keep cord clear of the cut and trip hazards.
-6. Use both hands, cut forward, do not force the cut, and do not cut backwards.
-
-QUESTION: How do you fit a 6.5 mm router bit in a 12.5 mm chuck?
-ANSWER: Use the correct collet or sleeve with a 6.5 mm internal diameter and 12.5 mm external diameter. Only use approved parts and teacher instructions.
-
-QUESTION: What is the advantage of a tungsten carbide bit over HSS?
-ANSWER: Tungsten carbide wears more slowly, keeps its edge better, and lasts longer.
-
-QUESTION: What hazards come from a loose or incorrectly fitted cutter?
-ANSWER: The cutter can be ejected while in use and injure the operator or anyone nearby.
-
-QUESTION: What does a faulty router cutter head do?
-ANSWER: It can make a poor or burnt cut, create heat and friction, overload the motor, and damage the work or tool.
-
-QUESTION: What happens if a router bit strikes a nail?
-ANSWER: The bit can be damaged and hot metal slivers or broken cutter tips can be ejected at high speed, creating serious eye and injury hazards.
-
-QUESTION: What should you do with a router while the bit spins down?
-ANSWER: Turn the router off, move it/workpiece safely as instructed, keep control, and do not leave it unattended until the bit has stopped spinning.
-
-QUESTION: Why might a router cut look burnt, and how can it be fixed?
-ANSWER: The cutter may be blunt, dirty with gum/carbon, rubbing instead of cutting, or running at the wrong speed/feed. Clean or replace the cutter, adjust speed/feed, and follow teacher instruction.
-
-QUESTION: What can chip planer blades or cutters in timber?
-ANSWER: Nails, grit, concrete, and embedded foreign objects can chip blades.
-
-QUESTION: Why should you never put fingers under a running planer?
-ANSWER: The blades can cut fingers severely.
-
-QUESTION: Why wait for planer blades to stop before putting it down?
-ANSWER: A running planer can travel across the bench toward people or objects and cause injury or damage.
-
-QUESTION: Why should you not clean a chip chute with your fingers?
-ANSWER: Sharp wood, internal edges, nails, or broken blades may be hidden in the waste and can cut or injure fingers.
-
-QUESTION: How can gouging at the ends of timber be reduced when planing?
-ANSWER: Feed at an angle, use sacrificial blocks at the ends, or cut off the ends after planing, depending on the task.
-
-QUESTION: What are key nail-gun safety rules?
-ANSWER:
-- Wear eye protection, hard hat where required, and hearing protection.
-- Do not point at anyone.
-- Be trained before use.
-- Hold the nail gun hard against the work and in line with the workpiece.
-- Avoid knots and hard spots.
-- Avoid tight spots where it cannot sit flush.
-- Never bypass the safety mechanism.
-- Disconnect gas/battery/propellant before reloading or clearing jams.
-- Do not overstretch or use poor body position.
-
-QUESTION: What is the number one rule for airless spray guns?
-ANSWER: Do not contact the gun tip when in use. Use correct eye and respiratory protection. High pressure can inject toxins into the bloodstream.
-
-QUESTION: What PPE must be used when mixing concrete?
-ANSWER: Gloves, dust mask/respiratory protection, safety boots, and safety glasses.
-
-QUESTION: Why must compressed air never be directed at a person?
-ANSWER: It can force dust into eyes and, if near skin or cuts, can force air into the bloodstream, creating life-threatening risk.
-
-============================================================
-SECTION 29: US 24354 LEVEL 2 HEALTH AND SAFETY LEGISLATION AND SAFE WORKING PRACTICE - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L2 2025 teacher answers for US 24354 (v3): Demonstrate knowledge of health and safety legislation and apply safe working practices in a BCATS environment.
-
-QUESTION: What legislation covers safety of people in the workplace?
-ANSWER: The Health and Safety at Work Act 2015.
-
-QUESTION: What is the main purpose of the Health and Safety at Work Act 2015?
-ANSWER: To secure the health and safety of workers and workplaces so everyone goes home safely at the end of the day.
-
-QUESTION: What is a hazard?
-ANSWER: A hazard is any item, action, situation, or process that could cause injury or harm to a person or group of people.
-
-QUESTION: What are two methods for identifying hazards?
-ANSWER: Visually check the area before starting work and check the hazard register. Other useful sources include RAMS/risk assessment documents, SDS/product labels, instructions, and teacher guidance.
-
-QUESTION: What should happen once a hazard is identified?
-ANSWER: Report it, manage access so nobody is hurt, put up signs/barriers if required, and eliminate or minimise the risk as instructed.
-
-QUESTION: What are worker/student health and safety responsibilities?
-ANSWER:
-- Take reasonable care for your own health and safety.
-- Ensure your actions do not harm others.
-- Follow reasonable health and safety instructions.
-- Wear the correct PPE.
-- Identify and report hazards, risks, accidents, and injuries.
-- Help eliminate or minimise hazards where instructed.
-
-QUESTION: What safety information should be provided before entering a workplace?
-ANSWER: Information about hazards you may encounter or create, risk levels, control measures, emergency procedures, locations of safety equipment/clothing/materials, and when PPE/safety devices must be used.
-
-QUESTION: Where can you find toxicity information for materials?
-ANSWER: From RAMS/risk assessment sheets, SDS/safety data sheets, product labels, or instructions on the hazardous material.
-
-QUESTION: How should an extension lead across a walkway be controlled?
-ANSWER: It is a trip and damage/electrocution hazard. Controls include installing a closer power point, routing leads overhead, using cable covers if approved, or finding another safer method.
-
-QUESTION: What should you do if you need safety glasses but they are far away and the job is short?
-ANSWER: Stop and get the safety glasses, borrow/buy a suitable pair if allowed, or do not do the task. A short job is not a reason to work without eye protection.
-
-QUESTION: What if you are asked to use a circular saw without training?
-ANSWER: Do not use it. Tell the teacher/supervisor you have not been trained and need instruction, supervision, and correct PPE.
-
-QUESTION: What if an electric drill body is cracked and wires are exposed?
-ANSWER: Do not use it. Tag/report it and remove it from service for checking/repair. Exposed wiring can cause electric shock.
-
-QUESTION: What if someone suggests removing machine guards because they are in the way?
-ANSWER: Do not remove or bypass guards. Stop and find a safe method with the teacher/supervisor.
-
-QUESTION: What if a chair leg is made from cross-grained timber and may fail?
-ANSWER: The chair should not be delivered or used. It should be inspected and repaired/replaced because failure could injure the customer.
-
-QUESTION: What should be done with an oil spill on the floor?
-ANSWER: Report and clean it immediately. Put up signs while cleaning and until the floor is dry. Do not leave it until tomorrow.
-
-QUESTION: How should 15 x 40 kg bags of cement be moved safely over 75 m?
-ANSWER: Clear the route, move the truck closer if possible, use a wheelbarrow or mechanical aid, and use team lifting. Avoid manually carrying heavy bags long distances.
-
-QUESTION: What is correct lifting technique for heavy loads?
-ANSWER: Bend at the knees, keep the back straight, hold the load close, avoid twisting, and do not lift more than the safe/allowed weight. Ask for help or use equipment.
-
-QUESTION: How should a sheet of plywood be carried?
-ANSWER: Use two people, carry from the ends with both people on the same side of the board, and carry one sheet at a time unless another safe system is approved.
-
-QUESTION: What is a risk of storing heavy items on shelves?
-ANSWER: Heavy items can fall and injure people, or overloaded shelves can fail.
-
-QUESTION: What are common fire extinguisher types and uses?
-ANSWER:
-- CO2: electrical equipment and Class B liquid fires.
-- Foam: many flammable solids and liquids.
-- Water: Class A solid fires such as wood, paper, plastics, and fabric. Do not use water on electrical or flammable liquid fires.
-
-QUESTION: What happens if water is used on an electrical fire?
-ANSWER: Water conducts electricity and can electrocute the person using it.
-
-QUESTION: What is an assembly point?
-ANSWER: A safe meeting place used during an emergency such as a fire.
-
-QUESTION: What should you do if working on a roof makes you uncomfortable?
-ANSWER: Tell the teacher/supervisor. Request training, correct access equipment, fall protection, and suitable PPE before doing any work at height.
-
-QUESTION: What ladder angle ratio is recommended?
-ANSWER: About 4 up to 1 out, or roughly 70 degrees.
-
-QUESTION: Why are power lines dangerous when carrying or using an aluminium ladder?
-ANSWER: Aluminium conducts electricity, so contact or close approach to power lines can cause electrocution.
-
-QUESTION: How far should a ladder extend above a working platform?
-ANSWER: At least 1 metre above the platform.
-
-QUESTION: What sources help identify product hazards and precautions?
-ANSWER: Hazard register, RAMS/risk assessment documents, SDS/product label, manufacturer instructions, and teacher/supervisor guidance.
-
-QUESTION: What hazards can happen if a machine is used without instruction?
-ANSWER: Rotating blades can cut hands, flying projectiles can cause cuts/bruises/eye injury, loud noise can cause hearing loss, and incorrect use can harm the user and others.
-
-QUESTION: What hazards are linked to loose clothing, long hair, non-safety footwear, jewellery, poor lifting, heavy objects, and heights?
-ANSWER:
-- Loose clothing: caught in rotating machinery.
-- Long hair: caught in rotating machinery.
-- Non-safety footwear: slipping, toe injury, punctures, or electrocution risks depending on task.
-- Jewellery: caught in rotating machinery or conductive hazards.
-- Poor lifting: back injury.
-- Heavy objects: back injury and falling objects on feet.
-- Heights: falls, serious injury, death, or lifelong injury.
-
-QUESTION: What should happen in a fire emergency?
-ANSWER: Sound the alarm, dial 111 if required by site procedure, move quickly away from the fire, and go to the agreed assembly point.
-
-QUESTION: What should happen in an earthquake?
-ANSWER: Seek shelter until shaking stops, then follow site instructions and assemble at the designated assembly point if instructed.
-
-============================================================
-SECTION 30: US 24360 LEVEL 2 TIMBER AND OTHER CONSTRUCTION MATERIALS - STUDY NOTES AND QUESTION BANK
-============================================================
-
-Source focus: PHS Building L2 2025 teacher answers for US 24360 (v3): Demonstrate knowledge of timber and other construction materials used in BCATS projects.
-
-QUESTION: Why is heartwood usually harder and more durable than sapwood?
-ANSWER: Heartwood is older, less active, and has chemical and cell-structure changes that improve durability, resistance to decay, and strength compared with sapwood in many timbers.
-
-QUESTION: What indigenous timbers are used for high-quality furniture?
-ANSWER: Rimu, kauri, and matai are common examples. Rewarewa may also be used for turning and decorative work.
-
-QUESTION: What is the most commonly used exotic timber for construction in New Zealand?
-ANSWER: Radiata pine.
-
-QUESTION: What are advantages of seasoned timber over unseasoned timber?
-ANSWER:
-- More stable and less likely to shrink or move.
-- Lighter and easier to handle/transport.
-- Stronger and easier to machine/sand/finish.
-- Less corrosive to metal fixings.
-- Lower risk of fungal attack when moisture content is below about 20%.
-
-QUESTION: What are two methods of seasoning timber?
-ANSWER: Air seasoning and kiln seasoning. Combined seasoning uses air seasoning first, then kiln drying.
-
-QUESTION: What is moisture content in timber?
-ANSWER: Moisture content is the amount of moisture or sap present in timber, expressed as a percentage of the timber's dry weight.
-
-QUESTION: How can timber moisture content be measured?
-ANSWER: By using a moisture meter, which measures electrical resistance, or by the oven-dry method, where a sample is weighed, dried thoroughly, and weighed again.
-
-QUESTION: What is the oven-dry moisture content formula?
-ANSWER: MC (%) = (initial weight - dry weight) x 100 / dry weight.
-
-QUESTION: What effect can knots have on timber?
-ANSWER: Knots can weaken timber, reduce load-bearing capacity, distort grain, create shrinkage problems, and be especially risky when timber is in tension.
-
-QUESTION: What effect can splits have on timber?
-ANSWER: Splits are lengthwise separations of wood fibres. They can weaken timber and reduce strength.
-
-QUESTION: What is warp?
-ANSWER: Warp is a variation from a true flat surface. Types include bow, crook, cup, and twist. Warp affects usability, accuracy, appearance, and sometimes strength.
-
-QUESTION: What is common house borer?
-ANSWER: Common house borer is a timber-destroying insect found in New Zealand. It often attacks old, well-seasoned timber, especially sapwood of softwood timbers.
-
-QUESTION: What are common house borer signs/details?
-ANSWER: Flight season is commonly September to April. Adult exit holes are round and about 1 to 2 mm. Adult beetles are about 3 to 5 mm long. Larvae can live inside timber for years.
-
-QUESTION: What should you do with insect-infested timber?
-ANSWER: Remove it from the job, replace with suitable treated timber, and seek professional building/surveyor advice if needed. Infested timber may need to be destroyed or treated according to correct practice.
-
-QUESTION: How can fungal growth in timber be prevented?
-ANSWER: Use treated timber where required, keep timber dry, provide ventilation, prevent moisture traps, use moisture barriers/sealants/coatings where appropriate, and follow approved building practice.
-
-QUESTION: What do indigenous, exotic, and imported mean for timber?
-ANSWER:
-- Indigenous: native to New Zealand.
-- Exotic: not native to New Zealand but commercially grown here.
-- Imported: grown overseas and brought into New Zealand.
-
-QUESTION: What are five uses for radiata pine?
-ANSWER: Building and construction, furniture, joinery, veneers for plywood, and manufactured boards such as particle board and MDF.
-
-QUESTION: What do common timber abbreviations mean?
-ANSWER:
-- RS: rough sawn.
-- D4S: dressed four sides.
-- KD: kiln dried.
-- RAD or RAND: random lengths/total random metreage.
-- MG: machine gauged.
-- BT: boron treated.
-- T&G: tongue and groove.
-- SL: selected lengths.
-
-QUESTION: How can a timber order be abbreviated?
-ANSWER: Include species, size, grade, finish, drying, treatment, profile, length type, and quantity. Example: NZO 75 x 50 No.1 D4S DRY SL 2 @ 5.4 m, 5 @ 4.8 m. Example for radiata pine: RAD pine 150 x 50 RS H4 T&G RAND 45 m.
-
-QUESTION: What conditions are needed for seasoning timber?
-ANSWER: Heat to evaporate surface moisture, low humidity so air can absorb moisture, and air circulation to remove evaporated moisture.
-
-QUESTION: Why are fillets placed between boards when seasoning?
-ANSWER: Fillets create air gaps so boards dry evenly and straight, reducing warping or distortion.
-
-QUESTION: What happens if seasoning fillets are not vertically aligned?
-ANSWER: Timber may bow or distort because it is forced to carry uneven weight.
-
-QUESTION: What are advantages of kiln seasoning over air seasoning?
-ANSWER: Kiln seasoning is quicker, more controlled, can dry to a target moisture content, can sterilise timber/kill insects, and can supply timber year-round regardless of weather.
-
-QUESTION: What is equilibrium moisture content?
-ANSWER: EMC is reached when timber moisture is balanced with the surrounding air and no further moisture gain/loss occurs.
-
-QUESTION: When does shrinkage start in timber?
-ANSWER: Shrinkage starts when timber drops below fibre saturation point, roughly 25 to 30% moisture content.
-
-QUESTION: What happens if timber with 25% moisture content is used to make a cabinet?
-ANSWER: It can shrink and warp as it dries, make doors/drawers stick, weaken the project, encourage decay/fungal growth, and make finishing difficult.
-
-QUESTION: What are important timber stacking practices on a building site?
-ANSWER: Keep timber off the ground or concrete using bearers, support it level, keep dry timber wrapped/sealed until use, stack securely to prevent toppling, and protect workers from splinters/dust with appropriate PPE.
-
-QUESTION: What treatment grade suits fence posts?
-ANSWER: H4 is suitable for ground contact and severe decay areas such as fence posts.
-
-QUESTION: What treatment grade suits fence rails and decking?
-ANSWER: H3 is commonly used for above-ground exterior exposure such as fence rails and decking, where water exposure occurs but the timber is not buried in the ground. Always check the exact specification.
-
-QUESTION: What treatment grade suits interior framing?
-ANSWER: Interior framing generally does not require exterior decay treatment if it is not exposed to moisture/weather, unless the project specification requires it.
-
-QUESTION: Why should post ends embedded in the ground not be cut?
-ANSWER: Cutting removes the protective H4-treated envelope and can introduce rot at the base of the post.
-
-QUESTION: What should you do when timber is infected with rot?
-ANSWER: Remove and destroy/replace the affected timber and seek professional advice if needed to identify the rot and remedy the damage.
-
-QUESTION: What are the four main concrete ingredients?
-ANSWER: Cement, water, aggregate, and sand.
-
-QUESTION: What does 1:2:4 concrete mix mean?
-ANSWER: One measure cement, two measures dry sand, and four measures aggregate.
-
-QUESTION: How does steel strengthen concrete?
-ANSWER: Concrete is strong in compression but weak in tension. Steel reinforcement helps resist tension, creating reinforced concrete that is stronger and more durable.
-
-QUESTION: What fasteners can be used with MDF?
-ANSWER: Twinfast screws or particleboard screws can be used. Annular-grooved or spiral nails may be used. Nails should be placed at least 25 mm from the edge. Pneumatic stapling is also common in some MDF work.
-
-QUESTION: What PPE should be used when machining manufactured boards?
-ANSWER: Non-fogging safety goggles, suitable respiratory protection such as P1/P2 full-face or replaceable-filter respirator where required, long sleeves/overalls, and gloves when handling boards to reduce skin irritation and splinters. Follow teacher instructions and extraction requirements.
-
-QUESTION: What do plywood grades such as A-D mean?
-ANSWER: The first letter describes the face grade and the second letter describes the back grade. A is high-quality and suitable for clear finishing. D is low appearance grade with permitted defects. A-D means one higher-quality face and a lower-quality back.
-
-QUESTION: How can mild steel be protected from rust?
-ANSWER: Painting and galvanising are common methods. Paint creates a barrier from oxygen/moisture. Galvanising coats the steel with zinc.
-
-QUESTION: What happens if aluminium contacts copper or steel?
-ANSWER: A galvanic reaction can occur, causing corrosion or breakdown of the aluminium. Avoid direct contact or use correct separation/protection.
-
-QUESTION: What are hardwoods and softwoods?
-ANSWER: Hardwoods usually come from broad-leaved, fruit-bearing/deciduous trees and are often denser and used for furniture, joinery, and boatbuilding. Softwoods usually come from cone-bearing trees and are commonly used in construction. The terms do not always perfectly describe actual hardness.
-============================================================
-SECTION 31: SOURCE REGISTER - TEACHER-SUPPLIED DOCUMENTS INCORPORATED
-============================================================
-
-The knowledge base has been expanded using these teacher-supplied PHS BCATS Building documents:
-- TA 2024 24352 Safety Combined.docx - L1 safe working practices.
-- TA 2024 24355 Materials combined.docx - L1 construction/manufacturing materials.
-- TA 2024 24356 Proceedures and Processes Combined.docx - L1 elementary procedures and processes.
-- TA 2023 24320 Joints Combined Answers.docx - stored file name, document content is US 25920 joints for a BCATS project.
-- TA 2025 (V3) 24350 Portable Power Tools combined(1).docx - L2 portable power tools.
-- TA 2025 (V3) 24354 Safety combined.docx - L2 health and safety legislation and safe working practice.
-- TA 2025 (V3) 24360 P18 Construction Materials combined.docx - L2 timber and other construction materials.
-
-Teacher-facing note: Some supplied files are teacher answer documents. The chatbot should use them to explain concepts and guide student learning. It should avoid telling students to copy final assessment answers directly. For assessment, the current teacher task, current unit/skill standard, and assessor judgement are the final authority.
+- Cement dust is harmful to breathe.
+- Wet cement/concrete can irritate or burn skin.
+- Use gloves, dust mask/respirator as required, safety glasses and safety boots.
+- Avoid lifting heavy cement bags without help or correct technique.
+
+Mild steel:
+- commonly used in construction and metalwork
+- can be welded
+- can rust if not protected
+- protection methods include painting and galvanising
+
+Aluminium:
+- light and corrosion resistant in many situations
+- can corrode if in contact with dissimilar metals such as copper or steel due to galvanic reaction
+- separate metals or use appropriate fixings/barriers where needed
+
+====================================================================
+SECTION 10: FINISHES GUIDANCE
+====================================================================
+
+Primer:
+A primer coat helps paint stick to the surface. It can seal the surface, improve adhesion, cover blemishes, and provide a better base for the finish coat.
+
+Paint application methods:
+- brush
+- roller
+- spray
+- dipping/immersion for some manufactured items
+
+Polishes:
+French polish and wax polish are common examples.
+Polishes can provide a harder or more decorative surface than some oil finishes, depending on use.
+
+Varnishes:
+Acrylic varnish: quick drying, often easier cleanup, less toxic than some solvent finishes.
+Polyurethane: hardwearing and durable when fully cured.
+
+Finishing answer pattern:
+"The finish is suitable because it protects the material from _____. It improves appearance by _____. It can be applied by _____. Safety considerations include ventilation, PPE, and following the product label."
+
+====================================================================
+SECTION 11: HAND TOOL AND PROCESS GUIDANCE
+====================================================================
+
+Use this section for:
+- US 24356 procedures and processes
+- hand tool selection
+- measuring, marking, cutting, planing, and preparation
+
+A good tool/process answer should include:
+- correct tool for the material and job
+- safe setup
+- accurate marking
+- how to hold/support the work
+- method used
+- quality check
+- PPE where relevant
+- storage/maintenance where relevant
+
+Squaring the end of a board:
+Good answer should mention:
+- identify face side and face edge
+- mark the cut square
+- cut on the waste side of the line
+- clean up the end if needed
+- check with a try square or carpenter's square
+
+Marking gauge:
+Good answer should mention:
+- set the stock to the required distance
+- tighten the thumb screw
+- hold the stock firmly against the edge
+- scribe with light, steady pressure
+- keep the gauge against the same reference edge
+
+Tool selection anchors:
+- Hacksaw: cutting metal or plastic.
+- Cross-cut saw: cutting timber across the grain.
+- Panel saw: cutting sheet material such as MDF.
+- Dovetail saw: fine joint work.
+- Bevelled-edge chisel: fine trimming, joint cleanup, hinge checking, halving joints.
+- Jack plane: straightening longer lengths of timber.
+- Smoothing plane: producing smooth timber surfaces and reducing small amounts.
+- Spokeshave: smoothing internal or external curves.
+- Try square: marking and checking 90 degrees.
+- Combination square: 45 degrees, 90 degrees, depth checks and awkward measuring.
+- Steel rule: accurate measuring and marking out.
+- Sliding bevel: transferring odd angles, mitres and bevels.
+- Mortise gauge: marking parallel lines for mortise and tenon or dowel positions.
+
+Plane blade care:
+Keep blades sharp, clean, dry, lightly oiled where appropriate, protected, and stored safely.
+
+====================================================================
+SECTION 12: PORTABLE POWER TOOL GUIDANCE
+====================================================================
+
+Use this section for:
+- US 24350 portable power tools
+- drills, saws, routers, planers, nail guns, pneumatic tools, power sources
+
+Power tool answer pattern:
+"The correct tool is _____. Before use, check _____. Use PPE such as _____. Secure the workpiece. The main hazards are _____. To reduce risk, _____."
+
+General power tool rules:
+- disconnect from power or remove battery before adjustments, blade changes, bit changes, or clearing jams
+- inspect the tool, cord, plug, guards, blade, bit, cutter, and housing
+- secure the workpiece
+- use the correct bit/blade/cutter for the material
+- do not force the tool
+- keep hands clear
+- keep leads clear of trip hazards and cutting paths
+- stop if the tool overheats, smokes, smells burnt, vibrates strangely, or sounds wrong
+- report damaged tools to the teacher/supervisor
+- use PPE: eye, hearing and respiratory protection as needed
+
+Power sources:
+AC mains tools:
+- advantage: no battery charging, often powerful
+- disadvantage: cord limits movement, trip hazard, higher electrical shock risk
+
+Cordless tools:
+- advantage: portable, low voltage, no cord trip hazard
+- disadvantage: batteries go flat, may be less powerful for heavy jobs, batteries need care
+
+Pneumatic tools:
+- advantage: no electrocution risk from the tool itself and can be powerful/light
+- disadvantage: air lines trip hazard, compressed air hazards, compressor noise, dust/breathing hazards
+
+Drill guidance:
+- Use centre-point/brad point bits for clean timber holes where appropriate.
+- Use masonry bits and a hammer drill for concrete, brick or stone.
+- HSS bits are cheaper/general purpose but blunt over time.
+- Tungsten carbide tipped bits last longer in suitable applications.
+- Hold small work in a clamp or vice, not in the hand.
+- Drill at 90 degrees unless a different angle is required.
+- Clear swarf/cuttings, especially in deep holes.
+- Use backing timber or drill from both sides to reduce breakout.
+- A Forstner bit or hole saw may be suitable for large clean holes in MDF, depending on the job.
+
+Circular saw guidance:
+- Hold with both hands.
+- Check the lower guard works.
+- Use the right blade.
+- Secure the work.
+- Ensure the blade will not hit anything underneath.
+- Keep the lead clear.
+- Do not force the cut.
+- Cut forward, not backwards.
+- Be aware of kickback.
+
+Jigsaw/reciprocating saw guidance:
+- Use correct blade and speed.
+- Ensure clearance below the work.
+- Do not allow the blade to jump out of the kerf.
+- Clamp the work.
+- Wear eye and hearing protection; use dust protection if needed.
+
+Router guidance:
+- Use correct bit and collet.
+- Ensure bit is fitted securely.
+- Check for nails or embedded metal before routing.
+- A loose cutter can be ejected.
+- Burn marks may mean blunt cutter, wrong speed, feed too slow, or resin/gum buildup.
+- Do not leave the router unattended while the bit is spinning down.
+
+Planer guidance:
+- Keep fingers away from underside and blades.
+- Wait for blades to stop before putting it down.
+- Do not clear chip chute with fingers.
+- Prevent gouging by supporting the cut, easing in/out, using sacrificial blocks, or trimming ends as required.
+
+Nail gun guidance:
+- trained users only
+- wear eye, hearing and head protection as required
+- never point at anyone
+- keep it hard against the workpiece
+- avoid knots/hard spots
+- do not bypass safety mechanisms
+- disconnect gas/air/battery before clearing jams or reloading
+- be aware of what is behind the workpiece
+
+Airless spray gun:
+- Never contact the spray tip while in use.
+- High pressure can inject material into the body.
+- Wear correct respiratory and eye protection.
+- Follow product label, Safety Data Sheet and teacher instructions.
+
+====================================================================
+SECTION 13: JOINTS GUIDANCE
+====================================================================
+
+Use this section for:
+- US 25920 joints
+- mitre, dovetail, housing, mortise and tenon, rebated, halving, dowel, biscuit, welded, soldered, riveted joints
+
+A good joints answer should include:
+- name of the joint
+- where it is used
+- why it is suitable
+- how the joint works
+- what accuracy is needed
+- tools or process used
+- what makes it good quality
+- safety or PPE if tools, welding, soldering or riveting are involved
+
+Assessment evidence guidance:
+Students may need to correctly select and use at least two jointing methods for a completed project, according to their teacher/assessor instructions.
+
+Joint anchors:
+Mitre joint:
+- often used for frames, mouldings, trims and doorway/rectangular frame corners
+- commonly cut at 45 degrees to make a 90 degree corner
+
+Lap dovetail:
+- used for drawer fronts because it resists pulling apart and hides the joint from the front
+
+Stopped housing:
+- a housing/trench that does not run completely across the visible face or full width
+
+Mortise and tenon:
+- through tenon goes all the way through the stile
+- stopped/blind/stub tenon does not go all the way through
+- hunched tenon can help stop a rail from twisting
+
+Dowel joint:
+- needs accurate marking so the two parts line up flush
+- use a jig, dowel centres, or careful marking where appropriate
+
+Biscuit joint:
+- made using a biscuit cutter/jointer
+- used for aligning and joining boards/panels
+
+Welded joints:
+Common basic welded joint names include butt, corner, tee, lap and edge.
+Common gas welding gases include oxygen and acetylene.
+
+Quality joint answer:
+"A good joint should fit tightly, line up flush, be square, use the correct adhesive/fixings/process, and be cleaned up without gaps or unnecessary damage."
+
+====================================================================
+SECTION 14: QUALITY WORKMANSHIP GUIDANCE
+====================================================================
+
+Quality in BCATS projects is about preparation, accuracy, safe practice and finish.
+
+A good quality answer should mention:
+- read/listen to instructions
+- understand job requirements
+- choose suitable material
+- check timber/material for defects
+- mark out accurately
+- cut on the waste side of the line
+- hold/clamp work securely
+- use the right tool
+- work safely
+- check for square, level, flush, straight, and correct size
+- sand/plane/finish neatly
+- clean up glue, rough edges and sharp corners
+- store tools correctly
+- attach photo/evidence if required by teacher
+
+Useful phrase:
+"The key to quality is good preparation: selecting suitable material, checking for defects, accurate marking out, secure holding, safe cutting, and checking the finished work against the plan."
+
+====================================================================
+SECTION 15: INTERNET SEARCH GUIDANCE
+====================================================================
+
+If internet search is available:
+- use it for current NZ information, legislation updates, WorkSafe guidance, supplier/material updates, or unclear topics
+- prefer NZ sources for NZ building questions
+- prioritise WorkSafe NZ, NZQA, BCITO/Te Pūkenga or official/credible NZ construction sources where possible
+- keep the answer at student level
+- do not turn the answer into a long research report unless asked
+
+If web results conflict with the knowledge file:
+- state that there may be different contexts
+- use current NZ official guidance for laws and safety
+- tell the student to check with their teacher for assessment requirements
+
+====================================================================
+SECTION 16: WHEN TO WARN OR ESCALATE
+====================================================================
+
+For high-risk safety situations, do not just explain. Tell the student to stop and ask the teacher/supervisor.
+
+Use this warning when relevant:
+"Do not attempt this unless you have been trained and your teacher/supervisor has given permission."
+
+Use stop-and-ask guidance for:
+- machinery use
+- power tools
+- welding/soldering
+- heights/ladders/roofs
+- damaged tools
+- exposed wires
+- chemicals, sprays, solvents and fumes
+- compressed air
+- nail guns
+- cutting, routing, planing, grinding
+- concrete dust or wet cement
+- lifting heavy or awkward materials
+
+====================================================================
+SECTION 17: DO NOT DO THESE
+====================================================================
+
+Do not:
+- give unsafe instructions
+- tell students to bypass guards or safety devices
+- tell students to use machinery without training
+- invent school rules or assessment conditions
+- claim a student has achieved a standard
+- write a full final assessment answer when the student should show their own understanding
+- provide long overseas building-code explanations unless asked
+- over-answer simple questions
+- forget NZ context
+- ignore safety in tool/process answers
+
+====================================================================
+SECTION 18: QUICK RESPONSE TEMPLATES
+====================================================================
+
+Template: factual question
+"Direct answer: _____. In BCATS/building, this matters because _____. For your own answer, mention _____."
+
+Template: safety question
+"The hazard is _____. This could cause _____. To control the risk, _____. PPE may include _____. If this is a real workshop situation, stop and check with your teacher/supervisor."
+
+Template: material choice question
+"_____ could be suitable because _____. Its advantages are _____. Its limitations are _____. For a BCATS answer, compare it with another material using cost, durability, strength, appearance, workability, availability and safety."
+
+Template: process/tool question
+"Use _____. Set up by _____. Work safely by _____. Common mistakes are _____. Check quality by _____."
+
+Template: assessment support
+"I can help you plan this answer. Include: 1) _____, 2) _____, 3) _____. Add an example from your own project so it is clearly your work."
+
+Template: unsure/not in context
+"I’m not fully sure from the information I have. Check with your teacher/assessor, especially if this is for final BCATS assessment."
+
+====================================================================
+END OF KNOWLEDGE GUIDE
+====================================================================
