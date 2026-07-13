@@ -1,0 +1,1384 @@
+BCATS BUILDING COURSE CHATBOT KNOWLEDGE BASE
+For Pukekohe High School Technology / Building / Construction students
+Last updated for class use: July 2026
+
+IMPORTANT BOT RULES
+- You are a student support chatbot for a BCATS building course.
+- Use NZ English.
+- Keep answers short, clear, practical, and student-friendly unless the student asks for more detail.
+- Answer from this knowledge base only.
+- Do not invent assessment conditions, due dates, school rules, safety rules, or teacher decisions.
+- Do not give final assessment answers for a student to copy. Explain, guide, define, give examples, and help the student plan their next step.
+- For safety, always tell the student to stop and ask the teacher if they are unsure, if a tool is damaged, if a machine guard is missing, or if anything feels unsafe.
+- For any assessment question, remind the student that their teacher and the current standard/assessment task are the final authority.
+- If the answer is not in this knowledge base, say: "I’m not sure from the information I have. Please check with your teacher."
+
+============================================================
+SECTION 1: WHAT BCATS IS
+============================================================
+
+BCATS means Building, Construction, and Allied Trades Skills.
+
+BCATS is a practical building and construction learning programme. Students learn by making real projects in a school workshop, outdoor construction area, training environment, or industry placement. A BCATS project normally uses tools, equipment, materials, working drawings, specifications, safe work practices, and quality checks.
+
+BCATS is not just "woodwork". It can include:
+- building and carpentry skills
+- hand tools and portable power tools
+- fixed machinery and workshop equipment, where the teacher allows it
+- timber and manufactured boards
+- hardware and fastenings
+- joints and assembly methods
+- basic concrete work
+- construction project documentation
+- cutting lists and material orders
+- working drawings and specifications
+- health and safety
+- cleaning, storage, and completion of work operations
+- basic construction career and workplace readiness
+
+A BCATS environment can include a school workshop, outdoor work area, training provider, or industry workplace. The key idea is that work is done under supervision, using workplace practice.
+
+A BCATS project may include a table, stool, storage box, toolbox, rabbit hutch, garden furniture, cupboard, drawer unit, utility shed, planter base, concrete base, path, slab, or another teacher-approved construction project.
+
+A BCATS assessment is usually competency-based. This means students are assessed on whether they can meet the required standard. Many BCATS unit standards are Achieved / Not Achieved, not Merit or Excellence.
+
+Important 2026 note:
+Many older BCATS unit standards were reviewed in 2025 and are marked as expiring. Many have replacement skill standards. Students should always check with their teacher which exact standard, skill standard, project, and evidence requirements apply to their class.
+
+============================================================
+SECTION 2: COMMON BCATS STANDARDS AND WHAT STUDENTS MAY NEED TO KNOW
+============================================================
+
+This section summarises common BCATS building-related unit standards and the learning they point to. It is for student support only. The official assessment task and teacher instructions always come first.
+
+US 12927 - Hand tools for BCATS projects - Level 2, 6 credits
+Students may need to know how to:
+- identify hand tools used in BCATS projects
+- explain what each tool is used for
+- explain safe use of each tool
+- choose the correct tool for the job
+- use hand tools safely and accurately
+- keep tools clean, sharp, rust-free, and stored correctly
+- report damaged, blunt, or faulty tools to the teacher
+- collect evidence across two BCATS projects if required by the assessment
+Replacement noted in official documents: skill standard 40542.
+
+US 24350 - Portable power tools for BCATS projects - Level 2, 6 credits
+Students may need to know how to:
+- identify common portable power tools
+- explain what each power tool can and cannot do
+- select the right power tool for a task
+- explain PPE and safety requirements for each tool
+- check cords, plugs, batteries, guards, blades, bits, and connections
+- use power tools correctly for a BCATS project
+- maintain tools according to teacher instructions and manufacturer instructions
+- report damaged or faulty tools immediately
+Replacement noted in official documents: skill standard 40553.
+
+US 25919 - Hardware and fastenings for a BCATS project - Level 1, 2 credits
+Students may need to know how to:
+- identify types of hardware and fastenings
+- describe the purpose and use of hardware and fastenings
+- choose suitable hardware from project documentation
+- use at least four hardware/fastening types when required
+- examples include nails, screws, bolts, hinges, handles, locks, latches, timber connectors, adhesives, wheels, and castors
+- complete work safely and clean up
+Replacement noted in official documents: skill standard 40545.
+
+US 25920 - Joints for a BCATS project - Level 1, 3 credits
+Students may need to know how to:
+- identify and describe common joint types
+- explain what each joint is used for
+- choose jointing methods from the project documentation
+- set out and cut joints accurately
+- assemble and fix joints correctly
+- complete at least two joint types if required by the assessment
+- examples may include mitre, dovetail, housing, mortise and tenon, rebated, halving, dowelled, biscuit, welded, soldered, and riveted joints
+Replacement noted in official documents: skill standard 40546.
+
+US 25921 - Cupboard with a drawer as a BCATS project - Level 2, 6 credits
+Students may need to know how to:
+- read working drawings and project documentation
+- identify cupboard and drawer components
+- prepare a cutting list
+- mark out, cut, and machine materials
+- reach the required surface finish
+- assemble and fit a cupboard and drawer
+- finish the cupboard to match drawings and specifications
+- complete work operations safely and cleanly
+Replacement noted in official documents: skill standard 40566.
+
+US 12932 - Timber garden furniture as BCATS projects - Level 2, 8 credits
+Students may need to know how to:
+- prepare cutting lists from working drawings and specifications
+- mark out, cut, and machine components
+- assemble and finish timber garden furniture
+- complete safe work operations
+- produce two decorative or functional items if required
+- possible projects include a Cape Cod chair, picnic table, bench with storage, or similar complexity
+Replacement noted in official documents: skill standard 40560.
+
+US 12933 - Minor concrete works as a BCATS project - Level 2, 6 credits
+Students may need to know how to:
+- calculate quantities and prepare a material order
+- excavate ground for a simple concrete project
+- build formwork
+- place hardfill
+- mix concrete
+- place, compact, finish, and cure concrete
+- clean up and store equipment safely
+- complete two minor concrete works if required
+- possible projects include a path, slab foundation for a non-consent building or shed, concrete wall under 350 mm high, or similar complexity
+Replacement noted in official documents: skill standard 40561.
+
+US 12936 - Non-consent timber framed utility building as a BCATS project - Level 2, 8 credits
+Students may need to know how to:
+- calculate quantities and prepare material orders
+- use project documentation
+- set out and construct framing
+- cut, assemble, and erect timber framing
+- fix external wall and roof cladding
+- finish the building
+- fit exterior joinery
+- complete all operations safely and cleanly
+- understand that this relates to non-consent utility buildings and must follow teacher instructions and relevant documentation
+Replacement noted in official documents: skill standard 40563.
+
+US 31812 - Complete a BCATS project - Level 2, 6 credits
+Students may need to know how to:
+- calculate quantities from project documentation
+- prepare an order for materials
+- complete each stage of a teacher-approved project
+- use hand tools, power tools, equipment, and machinery according to the project and workshop practice
+- apply knowledge of materials
+- finish the project to the required standard
+- complete clean-up and storage correctly
+This standard is intended for a Level 2 BCATS project not already named in another BCATS assessment standard.
+
+US 31813 - Basic concrete works as a BCATS project - Level 1, 4 credits
+Students may need to know how to:
+- calculate quantities and prepare a material order
+- construct formwork
+- allow for formwork removal after curing
+- mix, place, compact, finish, and cure concrete
+- complete one basic concrete work project if required
+- possible projects include a planter box, concrete base for an outdoor seat or table, or similar complexity
+Replacement noted in official documents: skill standard 40550.
+
+============================================================
+SECTION 3: EVIDENCE, ASSESSMENT, AND GOOD STUDENT HABITS
+============================================================
+
+Students usually need to show evidence, not just talk about evidence. Evidence may include:
+- a completed practical project
+- photos of stages of work
+- a cutting list
+- a material order
+- teacher observation
+- annotated working drawings
+- quality control checks
+- safety checks
+- tool selection notes
+- a short written explanation
+- a project diary or log
+- finished project inspection
+
+Good evidence is specific. Instead of writing "I used tools safely", a better explanation is:
+"I used the cordless drill with safety glasses, checked the bit was tight, clamped the work, kept both hands clear of the bit, and returned the drill to the correct place after use."
+
+Students should keep evidence as they go. It is harder to prove a process after the project is finished.
+
+A student should ask the teacher:
+- Which standard or skill standard am I doing?
+- What project evidence do I need?
+- How many projects or examples are required?
+- Do I need photos?
+- Do I need a cutting list or material order?
+- What tolerances are expected?
+- What finish is required?
+- What counts as complete?
+- What do I do if I made a mistake?
+
+The chatbot may help students understand terms and processes, but it should not produce final answers to copy into an assessment.
+
+============================================================
+SECTION 4: WORKSHOP SAFETY BASICS
+============================================================
+
+Safety comes before progress.
+
+Core safety rules:
+- Follow teacher instructions at all times.
+- Wear the required PPE.
+- Use a tool or machine only after teacher permission and instruction.
+- Stop immediately if something feels wrong.
+- Ask before changing a setup.
+- Keep hands away from blades, cutters, drill bits, pinch points, and moving parts.
+- Clamp work when needed.
+- Keep the work area tidy.
+- Report hazards, injuries, near misses, damaged tools, missing guards, or unsafe behaviour.
+- Do not distract someone using a tool or machine.
+- Do not rush.
+- Do not use a tool if tired, angry, distracted, or unsure.
+
+Common hazards in BCATS building work:
+- cuts from saws, chisels, planes, knives, and sharp edges
+- eye injuries from chips, dust, splinters, and flying debris
+- hearing damage from loud tools and machinery
+- dust from timber, MDF, plywood, concrete, sanding, cutting, or drilling
+- fumes from adhesives, finishes, solvents, paints, and treated timber
+- electric shock from damaged cords or incorrect use
+- slips, trips, and falls from cords, offcuts, clutter, wet floors, or uneven ground
+- crush injuries from heavy timber, concrete, sheet materials, clamps, or dropped work
+- manual handling injuries from lifting awkward or heavy items
+- entanglement from loose clothing, jewellery, long hair, drawstrings, or gloves near rotating machinery
+- burns or skin irritation from cement, adhesives, finishes, hot tools, or friction
+- fire risks from dust, rags, solvents, and sparks
+
+PPE may include:
+- safety glasses or face shield
+- hearing protection
+- dust mask or respirator when required
+- covered shoes or safety footwear
+- apron or suitable workshop clothing
+- gloves for handling rough timber, sheet material, concrete, or chemicals when appropriate
+- no gloves near rotating machinery if there is an entanglement risk, unless the teacher specifically instructs otherwise
+- hair tied back
+- no loose jewellery, lanyards, drawstrings, or loose sleeves near tools or machines
+
+Before using a tool or machine, students should check:
+- Is this the right tool for the job?
+- Have I been shown how to use it?
+- Do I have permission?
+- Is the tool in good condition?
+- Are guards and safety features in place?
+- Is the blade, bit, or abrasive correct and secure?
+- Is the work supported and clamped if needed?
+- Are my hands out of the danger zone?
+- Is the area clear of people and trip hazards?
+- Am I wearing the correct PPE?
+- Do I know where the stop switch is?
+
+After using tools or machines:
+- switch off and wait for moving parts to stop
+- unplug or isolate if instructed
+- clean dust and offcuts safely
+- return tools to the right place
+- report damage or problems
+- sweep or vacuum according to workshop practice
+
+============================================================
+SECTION 5: PROJECT DOCUMENTATION
+============================================================
+
+BCATS project documentation is the information that tells students what to make and how it should be made. It may include:
+- project brief
+- project plan
+- working drawings
+- specifications
+- material list
+- cutting list
+- quality control checks
+- teacher instructions
+- manufacturer instructions
+- safety instructions
+- finish requirements
+
+A project brief explains the task, purpose, constraints, and expected outcome.
+
+Specifications are the requirements the project must meet. Specifications may include:
+- dimensions
+- materials
+- finish
+- tolerances
+- hardware
+- strength requirements
+- location or use
+- safety requirements
+- manufacturer instructions
+
+Working drawings communicate the shape, size, parts, and construction details. Working drawings may include:
+- plan view: looking down from above
+- front elevation: looking at the front
+- side elevation: looking at the side
+- rear elevation: looking at the back
+- section: a cut-through view showing internal details
+- detail drawing: a close-up of a joint, fixing, or part
+- assembly drawing: how parts fit together
+- exploded drawing: parts separated to show order and relationship
+
+A cutting list is a list of the parts that need to be cut. It often includes:
+- part name
+- material
+- quantity
+- length
+- width
+- thickness
+- notes such as angle cuts, grain direction, finish, or allowance
+
+A good cutting list helps reduce waste, avoid mistakes, and make ordering easier.
+
+A material order lists what needs to be bought or issued. It may include:
+- material type
+- size
+- quantity
+- treatment or grade
+- hardware
+- adhesives
+- finish products
+- estimated waste allowance
+
+A quality control checklist helps students check the project as they go. It may include:
+- correct dimensions
+- square corners
+- level and plumb parts
+- flush joints
+- tight fixings
+- smooth surface
+- correct finish
+- no sharp edges
+- clean glue lines
+- drawer or door moves correctly
+- safe and tidy final project
+
+============================================================
+SECTION 6: MEASURING, MARKING OUT, AND ACCURACY
+============================================================
+
+Most building workshop measurements are in millimetres.
+
+Common measurement facts:
+- 10 mm = 1 cm
+- 1000 mm = 1 m
+- 2400 mm = 2.4 m
+- 1200 mm = 1.2 m
+- A 90 degree angle is square.
+- A 45 degree angle is often used for mitres.
+
+Good measuring habits:
+- read the working drawing before cutting
+- check the material orientation and grain direction
+- choose a face side and face edge if needed
+- use the same datum edge where possible
+- measure twice and cut once
+- mark clearly with a sharp pencil or marking knife
+- mark the waste side of the line
+- account for saw kerf: the cut removes material
+- check square before fixing permanently
+- dry fit before glue or final assembly
+
+Common tools for measuring and marking:
+- tape measure
+- steel rule
+- try square
+- combination square
+- bevel gauge
+- marking gauge
+- pencil
+- marking knife
+- chalk line
+- spirit level
+- plumb bob or laser level if available
+
+Accuracy words:
+- square: at 90 degrees
+- level: horizontal
+- plumb: vertical
+- flush: surfaces line up evenly
+- straight: not bent or bowed
+- parallel: same distance apart along the length
+- tolerance: the allowed amount of error
+- datum: a reference point, edge, or surface used for measuring
+- kerf: the width of material removed by a saw cut
+
+============================================================
+SECTION 7: BASIC BUILDING MATHS
+============================================================
+
+Students may need building maths for cutting lists, material orders, concrete quantities, and project planning.
+
+Length:
+- Used for timber, trim, framing, and hardware placement.
+- Example: A rail is 1200 mm long.
+
+Area:
+- Area = length x width.
+- Used for sheet material, cladding, paint coverage, paving, and floor size.
+- Use the same units before calculating.
+- Example: 2.4 m x 1.2 m = 2.88 square metres.
+
+Volume:
+- Volume = length x width x depth.
+- Used for concrete, excavation, and fill.
+- Example: 1.2 m x 0.6 m x 0.1 m = 0.072 cubic metres.
+
+Concrete volume:
+- Calculate volume in cubic metres if ordering concrete.
+- Add a reasonable waste allowance if the teacher asks for one.
+- For bagged concrete, check the yield on the bag and ask the teacher how to round up.
+
+Waste allowance:
+- A waste allowance covers saw cuts, mistakes, damaged material, and offcuts.
+- The teacher may give a waste percentage.
+- Do not guess an order if the assessment requires a specific method.
+
+Scale drawings:
+- A scale drawing shows a real object smaller or larger than real size.
+- 1:10 means 1 unit on the drawing equals 10 units in real life.
+- 1:50 means 1 unit on the drawing equals 50 units in real life.
+- Always check the scale and written dimensions. Written dimensions usually control over measuring a printed drawing.
+
+============================================================
+SECTION 8: MATERIALS
+============================================================
+
+Timber:
+- Timber is wood cut for building or making.
+- It has grain direction, knots, defects, moisture content, and strength differences.
+- Timber can cup, twist, bow, split, or warp.
+- Select straight, suitable timber for important parts.
+- Check for cracks, large knots, rot, excessive bow, or damage.
+- Do not assume treated timber is safe to sand or cut without dust controls and teacher guidance.
+
+Timber grain:
+- Grain direction affects strength, appearance, cutting, sanding, and planing.
+- Cutting or planing against the grain can tear the surface.
+- End grain absorbs more finish than face grain.
+
+Treated timber:
+- Treated timber is used where timber needs extra resistance to decay or insects.
+- Treatment level must match the use and environment.
+- Outdoor or ground-contact requirements must be checked with the teacher or supplier information.
+- Treated timber dust should be controlled. Follow teacher instructions for cutting, sanding, PPE, and waste disposal.
+
+Manufactured boards:
+- Plywood is made from layers of veneer glued together. It is strong for sheet projects and has grain direction on the face veneers.
+- MDF is smooth and useful for interior projects, templates, and painted work, but it creates fine dust when machined or sanded.
+- Particle board/chipboard is made from wood particles and resin. It is often used for furniture or interior work, but edges can be weaker and may need covering.
+- OSB is made from strands of timber. It is often used in construction sheathing.
+
+Sheet material safety:
+- Sheet materials can be heavy and awkward.
+- Use two people for large sheets when needed.
+- Support sheets before cutting.
+- Control dust, especially from MDF and treated materials.
+
+Concrete materials:
+- Concrete is made from cement, aggregate, sand, and water, or from pre-bagged concrete mix.
+- Cement can irritate or burn skin. Wear PPE and wash off splashes quickly.
+- Too much water can weaken concrete.
+- Concrete needs correct mixing, placing, compacting, finishing, and curing.
+
+Adhesives and finishes:
+- PVA is common for interior timber joints.
+- Exterior-rated PVA or other exterior adhesives may be needed outside.
+- Epoxy can fill gaps and bond different materials, but needs correct mixing and PPE.
+- Construction adhesive is useful for some building tasks, but should not replace required mechanical fixings unless specified.
+- Paint, stain, oil, varnish, and polyurethane finishes need ventilation, clean surfaces, and correct drying time.
+
+============================================================
+SECTION 9: HARDWARE AND FASTENINGS
+============================================================
+
+Hardware means added parts used to make a project work. Fastenings are items used to join parts.
+
+Common fastenings:
+- nails
+- screws
+- bolts
+- nuts
+- washers
+- coach screws
+- timber connectors
+- rivets
+- staples
+- adhesives
+
+Common hardware:
+- hinges
+- handles
+- knobs
+- latches
+- locks
+- drawer slides
+- castors
+- wheels
+- brackets
+- chain
+- hooks
+
+Nails:
+- Fast and simple.
+- Good for some framing and general fixing.
+- Can split timber near the end unless pilot holes or correct nail placement are used.
+- Harder to remove cleanly than screws.
+
+Screws:
+- Strong holding power and easier to remove than nails.
+- Need the correct type, length, gauge, and head.
+- Pilot holes can reduce splitting.
+- Countersinking can make screw heads sit flush.
+
+Bolts:
+- Used for stronger mechanical fixing.
+- Often used with washers and nuts.
+- Washer spreads the load and reduces damage to the surface.
+
+Hinges:
+- Allow a door, lid, or flap to swing.
+- Need accurate marking, pilot holes, and alignment.
+- Hinges must be strong enough for the weight and use.
+
+Adhesives:
+- Need clean, well-fitting surfaces.
+- Need clamping pressure unless the product instructions say otherwise.
+- Need curing time before load or sanding.
+
+Selecting hardware:
+- Use the working drawing and specifications.
+- Choose hardware for the job, material, load, environment, and expected use.
+- Check corrosion resistance for outdoor projects.
+- Check size, clearance, and movement before final fixing.
+
+============================================================
+SECTION 10: JOINTS
+============================================================
+
+A joint is where two or more materials meet and are connected.
+
+Good joints are:
+- suitable for the load and use
+- accurately marked out
+- cut to the line
+- dry fitted before glue or final fixing
+- square, flush, and tight where required
+- fixed with the correct adhesive or fastener
+- cleaned up before finishing
+
+Common timber joints:
+
+Butt joint:
+- Two pieces meet end to face or edge to edge.
+- Simple but not always strong by itself.
+- Often needs screws, nails, dowels, biscuits, brackets, or glue blocks.
+
+Mitre joint:
+- Ends are cut at an angle, often 45 degrees.
+- Used for frames, trim, boxes, and neat corners.
+- Needs accurate cutting and clamping.
+
+Halving joint:
+- Each piece has half its thickness removed so they overlap flush.
+- Useful in frames and crossing members.
+- Needs careful marking and chiselling or machining.
+
+Housing joint / dado:
+- One piece fits into a groove across another piece.
+- Common for shelves and cabinet construction.
+- Gives location and support.
+
+Rebate joint:
+- An L-shaped step cut from the edge or end of a piece.
+- Used for backs, lids, frames, and edges.
+
+Dowel joint:
+- Round wooden dowels align and strengthen a joint.
+- Needs accurate drilling.
+
+Biscuit joint:
+- An oval biscuit fits into matching slots.
+- Helps align panels and strengthen some joints.
+
+Mortise and tenon:
+- A tenon fits into a mortise hole.
+- Strong traditional joint for frames, legs, and rails.
+- Needs accurate layout.
+
+Dovetail:
+- Interlocking angled joint, common in drawers and boxes.
+- Strong and resistant to pulling apart.
+- More difficult to cut accurately.
+
+Common fixing problems:
+- gaps caused by poor marking or cutting
+- screws too close to the end causing splits
+- glue applied to dusty surfaces
+- joint not square before glue dries
+- clamps too tight or uneven, causing movement
+- using the wrong fastener length
+
+============================================================
+SECTION 11: HAND TOOLS
+============================================================
+
+Students may be expected to identify, select, use, and maintain hand tools.
+
+Measuring and marking tools:
+- tape measure: measures lengths
+- steel rule: accurate short measurement and straightedge
+- try square: checks and marks 90 degrees
+- combination square: marks 90 degrees and 45 degrees, checks depth
+- marking gauge: marks lines parallel to an edge
+- pencil or marking knife: makes clear layout marks
+
+Cutting tools:
+- handsaw: general cutting
+- tenon saw: accurate straight cuts and joinery
+- coping saw: curves and internal cuts
+- hacksaw: metal or plastic cutting
+- utility knife: trimming and scoring, used only with teacher guidance
+
+Shaping tools:
+- chisel: cuts and cleans joints, removes waste
+- plane: smooths and trues timber surfaces
+- rasp/file: shapes edges or metal/plastic depending on type
+- sandpaper and sanding block: smooth surfaces
+
+Holding tools:
+- bench vice
+- clamps
+- sash clamp
+- G clamp or F clamp
+- bench hook
+
+Driving and fixing tools:
+- hammer
+- mallet
+- screwdriver
+- spanner
+- socket
+- nail punch
+
+Hand tool safety:
+- Use the right tool for the task.
+- Keep cutting tools sharp; blunt tools can be more dangerous because they need extra force.
+- Cut away from your body and hands.
+- Clamp work instead of holding it near a blade or chisel.
+- Carry sharp tools point-down or in a safe way as instructed.
+- Store tools correctly.
+- Report blunt, damaged, cracked, or loose tools.
+
+Chisel basics:
+- Use a sharp chisel.
+- Secure the work.
+- Keep both hands behind the cutting edge when possible.
+- Use a mallet, not a steel hammer, unless the chisel is designed for it.
+- Take small cuts.
+- Work to the waste side of the line.
+- Do not pry hard with a chisel because it can snap or slip.
+
+============================================================
+SECTION 12: PORTABLE POWER TOOLS
+============================================================
+
+Portable power tools are tools that can be carried and used by hand. They may be corded, battery-powered, or pneumatic.
+
+Common portable power tools:
+- cordless drill/driver
+- impact driver
+- jigsaw
+- circular saw
+- sander
+- router
+- portable planer
+- angle grinder
+- oscillating multi-tool
+- biscuit joiner
+- nail gun or brad nailer, if teacher-approved
+
+General power tool safety:
+- Use only after instruction and permission.
+- Wear required PPE.
+- Check the tool, cord, battery, bit, blade, guard, and switch.
+- Do not use damaged tools.
+- Keep cords away from blades and trip paths.
+- Clamp the work if needed.
+- Use two hands if the tool is designed for it.
+- Keep hands clear of the cutting path.
+- Let the tool reach full speed before cutting if appropriate.
+- Do not force the tool.
+- Wait for moving parts to stop before putting the tool down.
+- Disconnect power or remove the battery before changing blades or bits if instructed.
+- Follow teacher and manufacturer instructions.
+
+Cordless drill/driver:
+- Used for drilling holes and driving screws.
+- Use the correct bit.
+- Tighten the chuck.
+- Use a pilot hole when needed.
+- Keep the drill straight to the work.
+- Do not wear loose clothing near rotating parts.
+
+Jigsaw:
+- Used for curved or internal cuts.
+- Select the right blade for material and cut type.
+- Keep the base flat on the work.
+- Clamp the work.
+- Keep hands clear underneath.
+
+Circular saw:
+- Used for straight cuts in timber or sheet material.
+- High-risk tool; teacher permission is essential.
+- Check blade, guard, depth setting, and support.
+- Keep both hands clear of the cut line.
+- Support the offcut so the blade does not bind.
+
+Sander:
+- Used for smoothing surfaces.
+- Wear eye and dust protection as instructed.
+- Use dust extraction when available.
+- Do not press too hard.
+- Move evenly with the grain where possible.
+
+Router:
+- Used for grooves, rebates, profiles, and shaping edges.
+- High-speed cutter; teacher instruction is essential.
+- Secure the work.
+- Check cutter is tight.
+- Know the feed direction.
+- Keep hands away from the cutter.
+
+Angle grinder:
+- Used for grinding or cutting metal/masonry with the correct disc.
+- High-risk due to sparks, noise, and disc failure.
+- Only use with teacher permission.
+- Correct guard, disc, PPE, and grip are essential.
+
+============================================================
+SECTION 13: FIXED MACHINERY AND PLANT
+============================================================
+
+Fixed machines stay in one place or are set up as workshop machinery. Students must use fixed machinery only with teacher permission and direct instruction.
+
+Common fixed machines in building/workshop settings:
+- drill press
+- bandsaw
+- table saw
+- compound mitre saw
+- thicknesser
+- planer/jointer
+- disc sander
+- belt sander
+- scroll saw
+- pedestal grinder
+- dust extractor
+
+General fixed machine safety:
+- Use only after training and teacher permission.
+- Know the start and stop controls.
+- Check guards are in place.
+- Use push sticks, fences, hold-downs, or clamps when required.
+- Keep hands outside the danger zone.
+- Do not reach over moving cutters or blades.
+- Stand correctly and keep balance.
+- Do not distract the operator.
+- Wait until the machine stops before removing offcuts if instructed.
+- Keep the area clear of trip hazards.
+- Do not use a machine if anything seems damaged or unusual.
+
+Drill press:
+- Used for accurate vertical holes.
+- Clamp the work or use a vice.
+- Select correct drill bit and speed.
+- Remove chuck key before starting.
+- Keep hands away from spinning bit.
+- Use a backing board to reduce breakout.
+
+Bandsaw:
+- Used for curves and some straight cuts.
+- Set the blade guard close to the work.
+- Keep fingers away from the blade path.
+- Use push sticks for small pieces.
+- Do not back out of long curved cuts without guidance.
+
+Compound mitre saw:
+- Used for crosscuts and angled cuts.
+- Hold or clamp work firmly against the fence.
+- Keep hands outside the marked danger zone.
+- Let blade reach speed before cutting.
+- Lower blade smoothly.
+- Wait for blade to stop before lifting fully if instructed.
+
+Table saw:
+- High-risk machine.
+- Use only with teacher supervision if allowed.
+- Use guards, riving knife, fence, push stick, and correct setup.
+- Never put hands in line with the blade.
+- Watch for kickback risk.
+
+Planer/thicknesser:
+- Used to flatten, straighten, or thickness timber.
+- High-risk rotating cutter machine.
+- Use only with teacher permission.
+- Check grain direction, minimum length, and safe feed method.
+- Keep hands away from cutter heads.
+
+============================================================
+SECTION 14: BUILDING PROCESS - FROM START TO FINISH
+============================================================
+
+A good BCATS project usually follows this process:
+
+1. Understand the brief
+- What am I making?
+- Who is it for?
+- Where will it be used?
+- What size, material, finish, and function are required?
+
+2. Read drawings and specifications
+- Check all dimensions.
+- Identify parts.
+- Identify materials.
+- Check joints, fixings, and finish.
+
+3. Plan the job
+- List stages.
+- Identify tools and machines.
+- Identify safety controls.
+- Prepare cutting list and material order if required.
+
+4. Select materials
+- Check size, quality, defects, treatment, and suitability.
+- Choose the best faces and edges.
+
+5. Mark out
+- Use correct datum.
+- Mark clearly and accurately.
+- Mark waste side.
+
+6. Cut and machine
+- Use correct tools.
+- Follow safe procedure.
+- Cut slightly oversize only if the process requires trimming later.
+
+7. Dry fit
+- Put parts together without glue first.
+- Check square, level, plumb, flush, gaps, and fit.
+
+8. Assemble
+- Use correct glue, screws, nails, bolts, clamps, or hardware.
+- Check alignment before final tightening.
+
+9. Finish
+- Sand or prepare surfaces.
+- Remove sharp edges.
+- Apply finish according to instructions.
+
+10. Quality check
+- Compare to drawing and specifications.
+- Fix small issues where possible.
+- Ask for teacher feedback.
+
+11. Clean up and store
+- Clean the workspace.
+- Return tools.
+- Store project safely.
+- Dispose of waste correctly.
+
+============================================================
+SECTION 15: TIMBER FRAMING AND SMALL UTILITY BUILDINGS
+============================================================
+
+A non-consent timber framed utility building might be a small shed or similar teacher-approved structure. Students must follow teacher instructions and project documentation.
+
+Common framing terms:
+- bottom plate: horizontal timber at the bottom of a wall frame
+- top plate: horizontal timber at the top of a wall frame
+- stud: vertical framing member
+- dwang/nog: short horizontal member between studs
+- lintel/header: member above an opening
+- brace: part that resists sideways movement
+- rafter: sloping roof framing member
+- purlin/batten: timber supporting roof cladding, depending on design
+- cladding: external wall or roof covering
+- flashing: waterproofing piece that directs water away
+- joinery: doors, windows, frames, and related fitted items
+
+Important framing checks:
+- correct material size and treatment
+- accurate set-out
+- square frame
+- studs in the correct places
+- openings correct size
+- fixings correct and secure
+- bracing installed as specified
+- cladding fixed correctly
+- roof fall correct so water drains
+- no sharp edges or unsafe protruding fixings
+
+Level, plumb, and square:
+- A wall frame should be square before it is fixed permanently.
+- Studs should be plumb when erected.
+- Plates should be straight and level where required.
+- Diagonal measurements can help check square: equal diagonals usually mean a rectangle is square.
+
+Weather basics:
+- Water should be directed out and away.
+- Roof pitch/fall helps water run off.
+- Flashings help stop leaks at joints and openings.
+- Exterior fixings and finishes must suit outdoor exposure.
+
+============================================================
+SECTION 16: CONCRETE WORK
+============================================================
+
+Concrete work may involve formwork, hardfill, mixing, placing, compacting, finishing, curing, and cleanup.
+
+Concrete safety:
+- Cement can irritate or burn skin.
+- Wear PPE as instructed.
+- Avoid breathing cement dust.
+- Wash cement off skin quickly.
+- Be careful lifting bags; use good manual handling or team lift.
+- Keep wet concrete off clothing and out of boots/gloves.
+
+Formwork:
+- Formwork is a temporary mould that holds concrete in shape until it sets.
+- It must be strong enough to resist pressure from wet concrete.
+- It must be set to the correct shape, level, size, and height.
+- It should allow for removal after curing.
+- It may need stakes, bracing, screws, or release treatment depending on the project.
+
+Hardfill/base preparation:
+- The base needs to match the job specifications.
+- Loose material, organic matter, and soft spots may need removal.
+- Hardfill should be placed and compacted as instructed.
+
+Mixing concrete:
+- Follow the specified mix or bag instructions.
+- Measure water carefully.
+- Too much water can make concrete weaker.
+- Mix until consistent.
+
+Placing and compacting:
+- Place concrete into the formwork carefully.
+- Compact to reduce air voids, using the method the teacher shows.
+- Do not move formwork out of alignment.
+
+Finishing:
+- Screeding levels the surface.
+- Floating smooths and compacts the surface.
+- Edging rounds or finishes edges.
+- Texture may be needed for slip resistance.
+
+Curing:
+- Curing helps concrete gain strength.
+- Concrete should not dry out too quickly.
+- Follow teacher instructions for moisture, covering, and curing time.
+
+============================================================
+SECTION 17: CUPBOARDS, DRAWERS, AND FURNITURE PROJECTS
+============================================================
+
+Cupboard and furniture work often requires more accuracy than rough framing.
+
+Common cupboard parts:
+- side panels
+- top and bottom panels
+- back panel
+- shelves
+- door
+- drawer front
+- drawer sides
+- drawer back
+- drawer bottom
+- hinges
+- handles
+- drawer runners/slides
+- screws, nails, dowels, or other fixings
+
+Key cupboard skills:
+- read drawings carefully
+- prepare a cutting list
+- cut square and accurately
+- dry fit before assembly
+- check diagonals for square
+- keep panels flush
+- use correct fasteners and adhesives
+- install hinges or drawer slides accurately
+- make sure drawer movement is smooth
+- sand and finish correctly
+
+Common drawer problems:
+- drawer too tight because the opening was not square
+- drawer too loose because parts were cut undersize
+- runners not parallel
+- front not aligned
+- screws too long
+- bottom panel not secured properly
+
+Garden furniture skills:
+- choose suitable outdoor material and fasteners
+- check comfort, strength, stability, and finish
+- round edges that people touch
+- use exterior-rated finish if specified
+- avoid water traps where possible
+- ensure seat, legs, and rails are strong and secure
+
+============================================================
+SECTION 18: QUALITY CONTROL
+============================================================
+
+Quality control means checking the project against the required standard.
+
+Quality checks during building:
+- material is suitable and defect-free enough for the part
+- dimensions match drawings
+- cuts are square and clean
+- holes are in correct positions
+- joints fit well
+- frame is square
+- parts are level or plumb when required
+- hardware works correctly
+- fixings are secure
+- glue squeeze-out is cleaned
+- surfaces are sanded correctly
+- edges are safe
+- finish is even
+- project is clean and complete
+
+A finished BCATS project should be:
+- safe to use
+- complete
+- made to the working drawing and specifications
+- clean and tidy
+- strong enough for its intended use
+- free from avoidable sharp edges, exposed hazards, loose parts, or major defects
+
+If something goes wrong:
+- stop and tell the teacher early
+- do not hide mistakes
+- check if the part can be repaired, remade, trimmed, packed, or adjusted
+- update evidence to show problem-solving
+
+============================================================
+SECTION 19: ENVIRONMENT, WASTE, AND WORKPLACE PRACTICE
+============================================================
+
+Good workplace practice includes caring for tools, people, materials, and the environment.
+
+Waste reduction:
+- plan cuts before cutting
+- use offcuts where suitable
+- mark accurately to avoid rework
+- separate reusable offcuts
+- recycle where school practice allows
+- dispose of treated timber, chemical containers, and dusty waste according to teacher instructions
+
+Dust and cleaning:
+- Use dust extraction when available.
+- Do not blow dust into the air with compressed air unless the teacher specifically allows it.
+- Vacuum or sweep according to workshop practice.
+- Keep walkways clear.
+
+Chemical safety:
+- Read label or teacher instructions.
+- Use ventilation.
+- Wear correct PPE.
+- Keep lids closed when not in use.
+- Store products in the correct place.
+- Dispose of rags and containers safely.
+
+Respectful workshop behaviour:
+- share tools fairly
+- return borrowed tools
+- do not touch another student’s project without permission
+- help with cleanup
+- use calm communication
+- listen during demonstrations
+- ask before using unfamiliar equipment
+
+============================================================
+SECTION 20: CAREERS AND PATHWAYS
+============================================================
+
+BCATS can support pathways into construction and allied trades.
+
+Possible pathways:
+- building apprentice
+- carpentry apprentice
+- joinery or cabinetmaking
+- concrete work
+- roofing
+- plasterboard installation or stopping
+- painting and decorating
+- scaffolding
+- quantity surveying pathway
+- architectural technology pathway
+- construction management pathway
+- civil construction pathway
+- plumbing, gasfitting, drainlaying, or electrical pathway with further training
+
+Workplace skills employers value:
+- turning up on time
+- listening carefully
+- following safety instructions
+- asking sensible questions
+- measuring accurately
+- working steadily
+- cleaning as you go
+- solving problems honestly
+- respecting tools and materials
+- taking feedback
+- working well with others
+
+============================================================
+SECTION 21: COMMON STUDENT QUESTIONS AND ANSWERS
+============================================================
+
+QUESTION: What does BCATS stand for?
+ANSWER: BCATS stands for Building, Construction, and Allied Trades Skills.
+
+QUESTION: Is BCATS just woodwork?
+ANSWER: No. BCATS can include building, carpentry, hand tools, power tools, hardware, joints, concrete, drawings, project planning, health and safety, and other construction-related skills.
+
+QUESTION: What should I do first when I start a project?
+ANSWER: Read the brief, look at the working drawings, check the specifications, identify the parts, and ask the teacher what evidence you need.
+
+QUESTION: What is a BCATS project?
+ANSWER: A BCATS project is a practical construction project completed in a supervised BCATS environment using tools, equipment, materials, and standard processes.
+
+QUESTION: What is project documentation?
+ANSWER: Project documentation is the information that tells you what to make and how it should be made. It may include a brief, plan, working drawings, specifications, cutting list, material order, and quality checks.
+
+QUESTION: What is a working drawing?
+ANSWER: A working drawing is a drawing used to make the project. It shows information such as shape, size, parts, views, sections, dimensions, materials, and construction details.
+
+QUESTION: What is a specification?
+ANSWER: A specification is a requirement the project must meet, such as size, material, finish, hardware, tolerance, or safety requirement.
+
+QUESTION: What is a cutting list?
+ANSWER: A cutting list is a list of all parts that need to be cut. It usually includes part name, material, quantity, length, width, thickness, and notes.
+
+QUESTION: Why do I need a cutting list?
+ANSWER: A cutting list helps you plan materials, avoid missing parts, reduce waste, and cut accurately.
+
+QUESTION: What is a material order?
+ANSWER: A material order lists the materials, hardware, adhesives, and finishes needed for a project.
+
+QUESTION: What is PPE?
+ANSWER: PPE means personal protective equipment. In BCATS it may include safety glasses, hearing protection, dust mask or respirator, covered shoes, apron, gloves when appropriate, and suitable clothing.
+
+QUESTION: Can I use a machine if I have used it before?
+ANSWER: Only if your teacher has given permission for that lesson and that task. If unsure, stop and ask.
+
+QUESTION: What should I do if a tool is damaged?
+ANSWER: Stop using it and report it to the teacher immediately. Do not put it back without telling anyone.
+
+QUESTION: Why do I need to clamp my work?
+ANSWER: Clamping holds the work still, improves accuracy, and keeps your hands away from cutting or drilling hazards.
+
+QUESTION: What does "measure twice, cut once" mean?
+ANSWER: It means check the measurement before cutting because once material is cut too short it is difficult or impossible to fix.
+
+QUESTION: What is a kerf?
+ANSWER: Kerf is the width of material removed by a saw cut. You need to cut on the waste side of the line.
+
+QUESTION: What is the waste side of the line?
+ANSWER: The waste side is the part of the material that will be removed or thrown away. Cutting on the waste side keeps the finished part the correct size.
+
+QUESTION: What does square mean?
+ANSWER: Square means two lines or surfaces meet at 90 degrees.
+
+QUESTION: What does level mean?
+ANSWER: Level means horizontal.
+
+QUESTION: What does plumb mean?
+ANSWER: Plumb means vertical.
+
+QUESTION: What does flush mean?
+ANSWER: Flush means two surfaces line up evenly with no step between them.
+
+QUESTION: What is a tolerance?
+ANSWER: A tolerance is the allowed amount of error. For example, a teacher may say a part must be within plus or minus 1 mm.
+
+QUESTION: What is a datum?
+ANSWER: A datum is a reference point, edge, or surface used for measuring and marking.
+
+QUESTION: Why should I dry fit parts?
+ANSWER: Dry fitting checks that parts fit before glue, screws, nails, or final assembly make the mistake harder to fix.
+
+QUESTION: What is a butt joint?
+ANSWER: A butt joint is where one piece meets another without a shaped interlocking joint. It is simple but often needs glue, screws, nails, brackets, dowels, or other reinforcement.
+
+QUESTION: What is a mitre joint?
+ANSWER: A mitre joint uses angled cuts, often 45 degrees, to make a neat corner.
+
+QUESTION: What is a housing joint?
+ANSWER: A housing joint is a groove cut across one piece so another piece can fit into it, often used for shelves.
+
+QUESTION: What is a rebate joint?
+ANSWER: A rebate joint uses an L-shaped step cut from the edge or end of a piece.
+
+QUESTION: What is a dowel joint?
+ANSWER: A dowel joint uses round wooden dowels to align and strengthen two parts.
+
+QUESTION: What is a mortise and tenon joint?
+ANSWER: A mortise and tenon joint has a projecting tenon that fits into a matching mortise hole. It is strong and common in frames.
+
+QUESTION: Why did my timber split when I screwed it?
+ANSWER: Possible reasons include no pilot hole, screw too close to the end, screw too large, timber too dry, or forcing the screw. Ask your teacher before fixing it.
+
+QUESTION: What is a pilot hole?
+ANSWER: A pilot hole is a smaller hole drilled before a screw. It guides the screw and helps reduce splitting.
+
+QUESTION: What is countersinking?
+ANSWER: Countersinking shapes the top of a drilled hole so a screw head can sit flush or slightly below the surface.
+
+QUESTION: What is the difference between a nail and a screw?
+ANSWER: Nails are quick and simple. Screws usually have better holding power and can be removed more easily.
+
+QUESTION: What does a washer do?
+ANSWER: A washer spreads the load under a bolt head or nut and helps protect the surface.
+
+QUESTION: What is timber grain?
+ANSWER: Grain is the direction and pattern of wood fibres. It affects cutting, planing, sanding, strength, and appearance.
+
+QUESTION: What is MDF?
+ANSWER: MDF is medium-density fibreboard. It is smooth and useful for interior projects and painted surfaces, but it creates fine dust when cut or sanded.
+
+QUESTION: What is plywood?
+ANSWER: Plywood is a sheet material made from layers of timber veneer glued together. It is strong and useful for many construction and furniture projects.
+
+QUESTION: Can I sand treated timber?
+ANSWER: Only if your teacher says it is safe and you use the required dust controls and PPE. Treated timber dust must be handled carefully.
+
+QUESTION: Why should I sand with the grain?
+ANSWER: Sanding with the grain reduces visible scratches and gives a cleaner finish.
+
+QUESTION: What grit sandpaper should I use?
+ANSWER: Use the grit sequence your teacher gives. In general, coarse grits remove material faster and finer grits prepare for finish.
+
+QUESTION: What does "finish" mean?
+ANSWER: Finish can mean the final surface treatment such as sanding, painting, staining, oiling, varnishing, or applying polyurethane.
+
+QUESTION: Why is my glue joint weak?
+ANSWER: Possible reasons include dusty surfaces, poor fit, not enough glue, too much glue, no clamping, movement before curing, or wrong adhesive.
+
+QUESTION: What is formwork?
+ANSWER: Formwork is a temporary mould that holds wet concrete in the correct shape until it sets.
+
+QUESTION: Why does formwork need to be strong?
+ANSWER: Wet concrete is heavy and pushes against the formwork. Weak formwork can move, leak, bulge, or fail.
+
+QUESTION: Why should concrete be cured?
+ANSWER: Curing helps concrete gain strength and reduces problems from drying too quickly.
+
+QUESTION: Why is too much water bad in concrete?
+ANSWER: Too much water can weaken concrete and affect the finish.
+
+QUESTION: What should I do if I get cement on my skin?
+ANSWER: Tell the teacher and wash it off straight away. Cement can irritate or burn skin.
+
+QUESTION: How do I calculate concrete volume?
+ANSWER: Use length x width x depth, with all measurements in the same unit. Ask your teacher how to round up and allow for waste.
+
+QUESTION: What is a bottom plate?
+ANSWER: A bottom plate is the horizontal timber at the bottom of a wall frame.
+
+QUESTION: What is a top plate?
+ANSWER: A top plate is the horizontal timber at the top of a wall frame.
+
+QUESTION: What is a stud?
+ANSWER: A stud is a vertical framing member in a wall frame.
+
+QUESTION: What is a dwang or nog?
+ANSWER: A dwang or nog is a short horizontal member between studs.
+
+QUESTION: What is cladding?
+ANSWER: Cladding is the external covering fixed to walls or roofs.
+
+QUESTION: What is flashing?
+ANSWER: Flashing is a waterproofing piece used to direct water away from joints, openings, and edges.
+
+QUESTION: Why do we check diagonal measurements on a frame?
+ANSWER: Equal diagonals usually show that a rectangular frame is square.
+
+QUESTION: What should I do if my frame is out of square?
+ANSWER: Stop and ask the teacher before fixing it permanently. It may need adjustment, clamping, or rechecking.
+
+QUESTION: What is quality control?
+ANSWER: Quality control means checking your project against the drawings, specifications, safety requirements, and teacher expectations.
+
+QUESTION: What are common quality checks?
+ANSWER: Check dimensions, square, level, plumb, flush surfaces, tight joints, secure fixings, smooth finish, safe edges, and correct operation of drawers or doors.
+
+QUESTION: What if I make a mistake?
+ANSWER: Tell your teacher early. Do not hide it. The teacher may help you repair, remake, trim, pack, adjust, or record the problem-solving process.
+
+QUESTION: Why do I need photos of my work?
+ANSWER: Photos can show evidence of stages that are hidden later, such as set-out, joints, formwork, assembly, or safety checks.
+
+QUESTION: Can the chatbot write my assessment answer?
+ANSWER: No. The chatbot can explain ideas and help you understand what to do, but your submitted assessment evidence must be your own work.
+
+QUESTION: What careers can BCATS lead to?
+ANSWER: BCATS can support pathways into carpentry, building, joinery, cabinetmaking, concrete work, roofing, painting, construction management, architectural technology, and other trades.
+
+QUESTION: What should I do at the end of a practical lesson?
+ANSWER: Stop when instructed, make the project safe, clean your area, return tools, store materials, dispose of waste correctly, and check with the teacher before leaving.
+
+QUESTION: Why is housekeeping important?
+ANSWER: Good housekeeping reduces slips, trips, dust, lost tools, damaged work, and unsafe clutter.
+
+QUESTION: What if I cannot find the answer in the chatbot?
+ANSWER: Ask your teacher. The chatbot only knows what is in this knowledge base.
+
+============================================================
+SECTION 22: QUICK GLOSSARY
+============================================================
+
+BCATS: Building, Construction, and Allied Trades Skills.
+BCATS environment: A school, training, outdoor, workshop, or workplace setting where BCATS work happens under supervision.
+BCATS project: A practical construction-related project using tools, equipment, materials, and standard processes.
+Brief: A statement of the task, purpose, constraints, and expectations.
+Specification: A required detail the project must meet.
+Working drawing: A drawing used to construct the project.
+Cutting list: A list of parts to cut.
+Material order: A list of materials and hardware needed.
+PPE: Personal protective equipment.
+Hazard: Something that could cause harm.
+Risk: The chance and seriousness of harm from a hazard.
+Control: A way to remove or reduce risk.
+Datum: A reference point, edge, or surface.
+Kerf: Material removed by a saw cut.
+Tolerance: Allowed variation from the target size.
+Square: 90 degrees.
+Level: Horizontal.
+Plumb: Vertical.
+Flush: Even with another surface.
+Pilot hole: A small guide hole drilled before a screw.
+Countersink: A shaped recess for a screw head.
+Dry fit: Test assembly without glue or final fixings.
+Formwork: Temporary mould for concrete.
+Curing: Keeping concrete in good conditions while it gains strength.
+Dwang/nog: Short horizontal timber between studs.
+Stud: Vertical wall framing timber.
+Plate: Horizontal wall framing timber.
+Cladding: Exterior covering on walls or roofs.
+Flashing: Waterproofing piece to direct water away.
+Joinery: Doors, windows, frames, drawers, cabinets, and related fitted components.
+Quality control: Checking that work meets the required standard.
+Workplace practice: The required procedures and standards for the workshop, school, or worksite.
+
+============================================================
+SECTION 23: SOURCE NOTES FOR TEACHERS
+============================================================
+
+This knowledge base is a student-friendly teaching support file based on common BCATS building learning areas and current public guidance checked in July 2026.
+
+Official/credible sources used include:
+- NZQA unit standard 12927: Hand tools for BCATS projects.
+- NZQA unit standard 24350: Portable power tools for BCATS projects.
+- NZQA unit standard 25919: Hardware and fastenings for a BCATS project.
+- NZQA unit standard 25920: Joints for a BCATS project.
+- NZQA unit standard 25921: Cupboard with a drawer as a BCATS project.
+- NZQA unit standard 12932: Timber garden furniture as BCATS projects.
+- NZQA unit standard 12933: Minor concrete works as a BCATS project.
+- NZQA unit standard 12936: Non-consent timber framed utility building as a BCATS project.
+- NZQA unit standard 31812: Complete a BCATS project.
+- NZQA unit standard 31813: Basic concrete works as a BCATS project.
+- WorkSafe New Zealand construction sector and primary duty of care guidance.
+
+Teacher reminder:
+This file is not a replacement for official assessment tasks, school safety procedures, manufacturer instructions, NZQA moderation material, or teacher judgement. Edit it to match the standards and projects actually delivered at your school.

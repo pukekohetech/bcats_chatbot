@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BCATS Building Chatbot</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="chat-page" aria-label="BCATS building chatbot">
+    <section class="chat-window">
+      <header class="chat-header">
+        <div>
+          <h1>BCATS Building Helper</h1>
+          <p>Ask building, timber, tool, safety, and course questions.</p>
+        </div>
+      </header>
+
+      <div class="controls" aria-label="Chat settings">
+        <label>
+          Answer style
+          <select id="modeSelect">
+            <option value="short">Short</option>
+            <option value="standard" selected>Standard</option>
+            <option value="detailed">Detailed</option>
+          </select>
+        </label>
+
+        <label class="check-row">
+          <input id="useKnowledge" type="checkbox" checked>
+          Use BCATS file
+        </label>
+
+        <label class="check-row">
+          <input id="useWeb" type="checkbox" checked>
+          Use internet search
+        </label>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message bot">
+          Kia ora. Ask me a BCATS building question. I can use the course file and optional internet search before answering.
+        </div>
+      </div>
+
+      <form id="chatForm" class="chat-form">
+        <textarea id="questionInput" rows="2" placeholder="Ask a BCATS or building question..."></textarea>
+        <button id="sendBtn" type="submit">Send</button>
+      </form>
+
+      <details class="debug">
+        <summary>Tests / debug</summary>
+        <div class="button-row">
+          <button id="healthBtn" type="button">Check server</button>
+          <button id="testBtn" type="button">Test NVIDIA</button>
+          <button id="searchBtn" type="button">Test internet search</button>
+        </div>
+        <pre id="debugBox">Debug output will appear here.</pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

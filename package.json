@@ -1,0 +1,12 @@
+{
+  "name": "nvidia-render-bcats-chatbot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Render-ready BCATS building chatbot using NVIDIA chat completions, a course knowledge base, and optional internet search.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
