@@ -20,6 +20,10 @@ NVIDIA_API_KEY=nvapi-your-key-here
 
 ## Run locally
 
+Use Node.js 20 or newer. Run commands from the repository root. The server listens on all network interfaces and uses port 8787 unless you set `PORT`. Use a trusted network for local testing.
+
+Keep the key out of Git. If you use the local file option, add `/api_key.local.txt` to `.git/info/exclude` before creating the file.
+
 Option 1: use a local key file.
 
 1. Copy `api_key.local.example.txt`.
@@ -45,6 +49,10 @@ PowerShell:
 $env:NVIDIA_API_KEY="nvapi-your-key-here"
 node server.js
 ```
+
+## Verify the server
+
+Run `npm start` if the server is not already running. Open [the health endpoint](http://localhost:8787/api/health) and check `ok`, `model` and `hasNvidiaApiKey`. A detected key still needs a successful model request to confirm it works. Try a question about [the course material](knowledge_base.txt) with internet search disabled, then test search separately. Keep private student information out of test prompts.
 
 ## Deploy to Render
 
